@@ -20,7 +20,7 @@ Sitio estático (HTML + CSS + JS, sin build) para ctrajennybriggs.com.
 | `/asesoria/` | Asesorías personalizadas |
 | `/profesionales/` | Servicios para profesionales |
 | `/privacidad/` | Política de privacidad |
-| `/base/` | Página de prueba del sistema (no indexada) |
+| `/spa/` | Spa, paquetes postoperatorios, fajas y tratamientos |
 
 ## Cómo usar los atributos (sin tocar JS)
 - `data-cfg="guia.precio" data-format="price"`: escribe un dato de config.
@@ -41,7 +41,7 @@ Para probar, agrega `?debug=1` a cualquier URL: aparece un panel con los eventos
 - Ningún texto va encima de fotos o del producto.
 
 ## SEO y archivos del sitio (etapa 9)
-- `robots.txt` bloquea `/base/` y `/guia/gracias/`; `sitemap.xml` lista las páginas públicas (actualiza `lastmod` al cambiar textos).
+- `robots.txt` bloquea `/guia/gracias/`; `sitemap.xml` lista las páginas públicas (actualiza `lastmod` al cambiar textos).
 - Imagen para compartir: `assets/img/og-jennybriggs.jpg` (1200×630). La guía usa su portada.
 - Icono: `favicon.svg`.
 - `data-mailto="marca.email"` crea un enlace de correo (se oculta si falta el dato).

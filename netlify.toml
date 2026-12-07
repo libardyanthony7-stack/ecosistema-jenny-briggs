@@ -17,8 +17,19 @@
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
-# La página de prueba de la etapa 2 no se indexa
-[[headers]]
-  for = "/base/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"
+# Archivos de la web anterior (fotos, fajas, videos) siguen sirviéndose desde su proyecto de Netlify
+[[redirects]]
+  from = "/videos/*"
+  to = "https://jennybriggs.netlify.app/videos/:splat"
+  status = 302
+
+[[redirects]]
+  from = "/images/*"
+  to = "https://jennybriggs.netlify.app/images/:splat"
+  status = 302
+
+# Página de prueba retirada
+[[redirects]]
+  from = "/base/*"
+  to = "/"
+  status = 301

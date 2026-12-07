@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /base/
 Disallow: /guia/gracias/
 
 Sitemap: https://ctrajennybriggs.com/sitemap.xml
