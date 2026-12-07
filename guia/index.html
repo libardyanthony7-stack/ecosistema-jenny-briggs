@@ -14,7 +14,7 @@
 <meta property="og:locale" content="es_EC">
 <meta property="og:image" content="https://ctrajennybriggs.com/assets/img/guia/portada.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F7F1EC">
+<meta name="theme-color" content="#1F1917">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,14 +23,15 @@
 <script src="/assets/js/config.js"></script>
 <script src="/assets/js/main.js" defer></script>
 </head>
-<body class="p-guia" data-view-content='{"content_name":"Guia para un buen postoperatorio","content_type":"product","value":"cfg:guia.precio"}' data-vc-when="load">
+<body class="p-guia gx" data-view-content='{"content_name":"Guia para un buen postoperatorio","content_type":"product","value":"cfg:guia.precio"}' data-vc-when="load">
 
-<header class="topbar">
+<header class="topbar gx-top">
   <div class="wrap">
     <a href="/" class="logo">Jenny Briggs<small>Cosmiatra</small></a>
     <ul>
+      <li><a href="#para-quien">Para quién es</a></li>
+      <li><a href="#que-es">Qué es</a></li>
       <li><a href="#contenido">Contenido</a></li>
-      <li><a href="#sobre">Quién la escribe</a></li>
       <li><a href="#faq">Preguntas</a></li>
     </ul>
     <a class="btn btn-gold" href="#oferta">Comprar · <span data-cfg="guia.precio" data-format="price"></span></a>
@@ -38,119 +39,123 @@
 </header>
 
 <main>
-<!-- HERO -->
-<section class="hero guia-hero">
-  <div class="wrap split">
-    <div class="stack">
-      <span class="tag">Ebook · Edición profesional para cosmiatras</span>
-      <h1>Deja de improvisar con tus pacientes operadas. <em>Atiende con criterio y seguridad.</em></h1>
-      <p class="lead">En <strong>Guía para un buen postoperatorio</strong>, Jenny Briggs te entrega el método que usa en su cabina<span data-if="marca.aniosExperiencia"> desde hace <span data-cfg="marca.aniosExperiencia"></span> años</span>: qué revisar, qué decidir y qué registrar en cada visita, para que tus pacientes confíen en ti y tú trabajes tranquila.</p>
-      <div class="chips"><span>36 páginas · 18 capítulos</span><span>Fichas imprimibles A4</span><span>PDF de descarga inmediata</span></div>
-      <div class="price-line">
-        <div><small class="muted">Pago único</small>
+<!-- 1. HERO oscuro con foto y arcos dorados -->
+<section class="gx-hero" aria-labelledby="t-hero">
+  <div class="gx-arcs" aria-hidden="true"><i></i><i></i></div>
+  <picture class="gx-hero-photo">
+    <source media="(max-width:759px)" srcset="/assets/img/fotos/jenny-hero-movil.jpg">
+    <img src="/assets/img/fotos/jenny-hero.jpg" alt="Jenny Briggs, cosmiatra especialista en postoperatorio" width="1400" height="788" fetchpriority="high">
+  </picture>
+  <div class="wrap gx-hero-in">
+    <div class="gx-hero-copy">
+      <span class="gx-label">Guía para un buen postoperatorio</span>
+      <h1 id="t-hero">Deja de improvisar con tus pacientes operadas y <em>atiende con criterio y seguridad.</em></h1>
+      <p class="gx-hero-lead">El ebook para cosmiatras con el método que Jenny Briggs usa en su cabina: qué revisar, qué decidir y qué registrar en cada visita.</p>
+      <div class="gx-buy">
+        <div class="gx-price"><small>Pago único</small>
           <span class="price-old" data-if="guia.precioAntes"><span data-cfg="guia.precioAntes" data-format="price"></span></span>
-          <b class="price-big"><span data-cfg="guia.precio" data-format="price"></span></b></div>
-        <a class="btn btn-gold btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero la guía</a>
+          <b><span data-cfg="guia.precio" data-format="price"></span></b></div>
+        <a class="btn btn-gold btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero la guía <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
-      <ul class="trust">
-        <li>Garantía de 7 días</li><li>Acceso al instante en tu correo</li><li>Tarjeta o PayPal</li>
-      </ul>
+      <ul class="gx-trust"><li>PDF de descarga inmediata</li><li>Garantía de 7 días</li><li>Tarjeta o PayPal</li></ul>
     </div>
-    <figure class="media contain r-45 hero-book"><img src="/assets/img/guia/portada.jpg" alt="Portada del ebook Guía para un buen postoperatorio de Jenny Briggs" width="794" height="992" fetchpriority="high"></figure>
   </div>
 </section>
 
-<!-- DATOS -->
-<div class="alt facts-strip" aria-label="Datos de la guía">
+<!-- 2. PARA QUIÉN ES: tarjetas numeradas -->
+<section class="gx-dark gx-for" id="para-quien" aria-labelledby="t-for">
   <div class="wrap">
-    <div data-if="marca.aniosExperiencia"><b data-cfg="marca.aniosExperiencia"></b><span>años en cabina postoperatoria</span></div>
-    <div><b>18</b><span>capítulos ilustrados</span></div>
-    <div><b>5</b><span>fichas imprimibles</span></div>
-    <div><b>7 días</b><span>de garantía</span></div>
+    <div class="sec-head"><span class="gx-eyebrow">Para quién es</span><h2 id="t-for">Es para ti, <em>cosmiatra, si…</em></h2></div>
+    <ol class="gx-num">
+      <li class="reveal"><b>01</b><p>Ya recibes pacientes operadas y quieres atenderlas con un método claro.</p></li>
+      <li class="reveal"><b>02</b><p>Quieres empezar a trabajar el postoperatorio con orden desde el primer día.</p></li>
+      <li class="reveal"><b>03</b><p>Dudas cuándo continuar, cuándo adaptar la sesión y cuándo derivar al cirujano.</p></li>
+      <li class="reveal"><b>04</b><p>Necesitas elegir y controlar fajas, espumas y tablas con criterio.</p></li>
+      <li class="reveal"><b>05</b><p>Quieres documentar cada sesión y trabajar con respaldo.</p></li>
+      <li class="reveal"><b>06</b><p>Buscas responder las dudas de tus pacientes con seguridad.</p></li>
+    </ol>
+    <div class="gx-close">
+      <p>Atiende a tu próxima paciente operada con <em>criterio, orden y tranquilidad.</em></p>
+      <a class="btn btn-gold btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero la guía <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
   </div>
-</div>
+</section>
 
-<!-- EL RETO -->
-<section class="tone" aria-labelledby="t-pain">
-  <div class="wrap split">
+<!-- 3. BENEFICIOS con mockup -->
+<section class="gx-benefits" aria-labelledby="t-ben">
+  <div class="gx-diag" aria-hidden="true"></div>
+  <div class="wrap gx-ben-in">
+    <div class="gx-mock" aria-hidden="true">
+      <img class="gx-mock-p1" src="/assets/img/guia/pag-drenaje.jpg" alt="" width="794" height="1123" loading="lazy">
+      <img class="gx-mock-p2" src="/assets/img/guia/pag-fajas.jpg" alt="" width="794" height="1123" loading="lazy">
+      <img class="gx-mock-cover" src="/assets/img/guia/portada.jpg" alt="" width="794" height="992" loading="lazy">
+      <span class="gx-pedestal"></span>
+    </div>
+    <div class="gx-ben-copy">
+      <h2 id="t-ben">Con la guía <em>vas a:</em></h2>
+      <ul class="gx-checks">
+        <li>Seguir una ruta en cada visita: ingreso, revisión de seguridad, decisión, registro y seguimiento.</li>
+        <li>Reconocer las señales de alarma y saber cuándo detenerte y derivar al cirujano.</li>
+        <li>Elegir y controlar la faja, las espumas y las tablas con criterio.</li>
+        <li>Documentar cada sesión con fichas A4 listas para imprimir.</li>
+        <li>Responder las dudas frecuentes de tus pacientes con seguridad y respaldo.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. QUÉ ES -->
+<section class="gx-dark gx-what" id="que-es" aria-labelledby="t-what">
+  <div class="wrap gx-what-in">
     <div>
-      <span class="eyebrow">El reto en cabina</span>
-      <h2 id="t-pain">Una paciente operada confía en tus manos. <em>¿Tienes claro qué hacer en cada sesión?</em></h2>
-      <p class="muted">Si alguna de estas preguntas te ha quitado tranquilidad, esta guía es para ti. Responde cada una con un método claro que puedes consultar antes y durante la atención.</p>
+      <span class="gx-eyebrow">Conoce</span>
+      <h2 id="t-what">¿Qué es la <em>Guía para un buen postoperatorio?</em></h2>
+      <p>Es un ebook profesional de <strong>36 páginas y 18 capítulos ilustrados</strong>, escrito por Jenny Briggs para cosmiatras que atienden pacientes en recuperación postoperatoria.</p>
+      <p>Está ordenado como se vive el postoperatorio: <strong>desde la primera valoración hasta el checklist final</strong>, con gráficos, esquemas y casos de criterio.</p>
+      <p>Lo tienes en tu correo al instante para consultarlo <strong>antes y durante cada atención.</strong></p>
+      <a class="btn btn-gold btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero la guía <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
-    <div class="stack">
-      <ul class="cross qs">
-        <li>¿Qué debo revisar en la primera valoración?</li>
-        <li>¿Cuándo continúo, cuándo adapto la sesión y cuándo derivo al cirujano?</li>
-        <li>¿Cómo elijo y controlo la faja, las espumas y las tablas?</li>
-        <li>¿Cómo documento cada sesión para trabajar con respaldo?</li>
-      </ul>
-      <p class="answer">La respuesta está en una ruta clara: ingreso, revisión de seguridad, decisión, registro y seguimiento.</p>
-    </div>
-  </div>
-</section>
-
-<!-- PARA QUIÉN -->
-<section aria-labelledby="t-for">
-  <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Para quién es</span><h2 id="t-for">Para cosmiatras que quieren trabajar <em>con criterio profesional</em></h2><p>Para profesionales de la estética que ya reciben pacientes operadas, o que quieren empezar a hacerlo con orden.</p></div>
-    <div class="g3">
-      <div class="card reveal"><h3>Ordena tu consulta</h3><p>Una ruta clara: ingreso, revisión de seguridad, decisión, registro y seguimiento en cada visita.</p></div>
-      <div class="card reveal"><h3>Decide con criterio</h3><p>Cuándo continuar, cuándo adaptar la sesión y cuándo detenerte y derivar al cirujano.</p></div>
-      <div class="card reveal"><h3>Trabaja con respaldo</h3><p>Fichas para documentar cada sesión y bibliografía comentada para sustentar lo que haces.</p></div>
+    <div class="gx-what-media">
+      <figure class="gx-what-cover"><img src="/assets/img/guia/portada.jpg" alt="Portada del ebook Guía para un buen postoperatorio" width="794" height="992" loading="lazy"></figure>
+      <div class="gx-what-pages">
+        <figure><img src="/assets/img/guia/pag-drenaje.jpg" alt="Página interior sobre drenaje linfático" width="794" height="1123" loading="lazy"><figcaption>Drenaje linfático</figcaption></figure>
+        <figure><img src="/assets/img/guia/pag-fajas.jpg" alt="Página interior sobre fajas y compresión" width="794" height="1123" loading="lazy"><figcaption>Fajas y compresión</figcaption></figure>
+        <figure><img src="/assets/img/guia/pag-ficha.jpg" alt="Ficha imprimible A4 incluida" width="794" height="1123" loading="lazy"><figcaption>Ficha imprimible</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- CONTENIDO -->
-<section class="alt" id="contenido" aria-labelledby="t-inside">
+<!-- 5. CONTENIDO -->
+<section class="gx-content" id="contenido" aria-labelledby="t-inside">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Contenido</span><h2 id="t-inside">Todo lo que necesitas, <em>en un solo lugar</em></h2><p>18 capítulos ilustrados con gráficos y esquemas, ordenados como se vive el postoperatorio: desde la primera valoración hasta el checklist final.</p></div>
+    <div class="sec-head"><span class="gx-eyebrow">Contenido</span><h2 id="t-inside">18 capítulos, <em>todo en un solo lugar</em></h2></div>
     <ol class="chapters"><li>Recuperación estética</li><li>Alcance profesional</li><li>Preparación</li><li>Primera valoración</li><li>Evolución y reevaluación</li><li>Inflamación</li><li>Drenaje linfático</li><li>Fajas y compresión</li><li>Espumas y tablas</li><li>Aparatología</li><li>Durezas y cicatrices</li><li>Piel, heridas y drenajes</li><li>Nutrición</li><li>Descanso y movilidad</li><li>Señales de alarma</li><li>Comunicación y ética</li><li>Casos de criterio</li><li>Checklist profesional</li></ol>
-    <div class="g3 extras">
-      <div class="card"><span class="tag">Incluido</span><h3>Fichas imprimibles</h3><p>Ingreso, registro de sesión, seguimiento, comunicación y derivación, en tamaño A4.</p></div>
-      <div class="card"><span class="tag">Incluido</span><h3>Casos de criterio</h3><p>Tres situaciones reales de consulta y cómo decidir en cada una.</p></div>
-      <div class="card"><span class="tag">Incluido</span><h3>FAQ y bibliografía</h3><p>Las preguntas más frecuentes de las pacientes y las fuentes comentadas.</p></div>
-    </div>
-    <div class="pages g3">
-      <figure><div class="media contain r-45"><img src="/assets/img/guia/pag-drenaje.jpg" alt="Página interior de la guía sobre drenaje linfático" width="794" height="1123" loading="lazy"></div><figcaption>Drenaje linfático</figcaption></figure>
-      <figure><div class="media contain r-45"><img src="/assets/img/guia/pag-fajas.jpg" alt="Página interior de la guía sobre fajas y compresión" width="794" height="1123" loading="lazy"></div><figcaption>Fajas y compresión</figcaption></figure>
-      <figure><div class="media contain r-45"><img src="/assets/img/guia/pag-ficha.jpg" alt="Ficha imprimible A4 incluida en la guía" width="794" height="1123" loading="lazy"></div><figcaption>Ficha imprimible</figcaption></figure>
+    <div class="gx-extras">
+      <div><span>Incluido</span><h3>Fichas imprimibles A4</h3><p>Ingreso, registro de sesión, seguimiento, comunicación y derivación.</p></div>
+      <div><span>Incluido</span><h3>Casos de criterio</h3><p>Tres situaciones reales de consulta y cómo decidir en cada una.</p></div>
+      <div><span>Incluido</span><h3>FAQ y bibliografía</h3><p>Las dudas más frecuentes de las pacientes y las fuentes comentadas.</p></div>
     </div>
   </div>
 </section>
 
-<!-- LA DIFERENCIA -->
-<section aria-labelledby="t-change">
+<!-- 6. TRES PASOS -->
+<section class="gx-dark gx-steps" aria-labelledby="t-steps">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">La diferencia</span><h2 id="t-change">De atender con dudas a trabajar <em>con método</em></h2><p>Lo que cambia en tu consulta cuando tienes una ruta clara para cada visita.</p></div>
-    <div class="g2">
-      <div class="card"><h3>Sin una guía</h3>
-        <ul class="cross">
-          <li>Cada paciente operada es una apuesta y decides sobre la marcha.</li>
-          <li>No tienes claro cuándo seguir, cuándo adaptar o cuándo derivar.</li>
-          <li>Lo que haces en cada sesión no queda registrado.</li>
-          <li>Te cuesta explicarle a tu paciente qué es normal y qué no.</li>
-        </ul></div>
-      <div class="card featured"><h3>Con la guía de Jenny</h3>
-        <ul class="check">
-          <li>Sigues una ruta: ingreso, revisión de seguridad, decisión, registro y seguimiento.</li>
-          <li>Reconoces las señales de alarma y sabes cuándo detenerte y derivar al cirujano.</li>
-          <li>Documentas cada sesión con fichas listas para imprimir.</li>
-          <li>Respondes las dudas frecuentes de tus pacientes con seguridad y respaldo.</li>
-        </ul></div>
-    </div>
-    <div class="center cta-mid">
-      <a class="btn btn-gold btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero trabajar con método · <span data-cfg="guia.precio" data-format="price"></span></a>
-      <p class="small muted">Descarga inmediata · Garantía de 7 días</p>
-    </div>
+    <div class="sec-head"><h2 id="t-steps">Empieza en <em>3 pasos simples</em></h2></div>
+    <ol class="gx-step-list">
+      <li><b>01</b><h3>Compra segura</h3><p>Pagas una sola vez en Hotmart con tarjeta o PayPal.</p></li>
+      <li><b>02</b><h3>Recibe tu PDF</h3><p>El acceso llega a tu correo apenas se aprueba el pago.</p></li>
+      <li><b>03</b><h3>Aplica en cabina</h3><p>Usa la ruta y las fichas con tu próxima paciente operada.</p></li>
+    </ol>
+    <div class="center gx-step-cta"><a class="btn btn-gold btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero empezar hoy <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
   </div>
 </section>
 
 <!-- TESTIMONIOS (solo con testimonios reales) -->
-<section class="alt" id="testimonios" data-if="marca.testimoniosListos" aria-labelledby="t-testi">
+<section class="gx-testi" id="testimonios" data-if="marca.testimoniosListos" aria-labelledby="t-testi">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Lo que dicen las colegas</span><h2 id="t-testi">Cosmiatras que ya <em>trabajan con método</em></h2></div>
+    <div class="sec-head"><span class="gx-eyebrow">Lo que dicen las colegas</span><h2 id="t-testi">Cosmiatras que ya <em>trabajan con método</em></h2></div>
     <div class="g3">
       <figure class="quote"><p>[Testimonio real pendiente]</p><figcaption class="who">[Nombre] · Cosmiatra</figcaption></figure>
       <figure class="quote"><p>[Testimonio real pendiente]</p><figcaption class="who">[Nombre] · Cosmiatra</figcaption></figure>
@@ -159,75 +164,68 @@
   </div>
 </section>
 
-<!-- AUTORA (sin foto) -->
-<section class="tone" id="sobre" aria-labelledby="t-teacher">
-  <div class="wrap-narrow">
-    <span class="eyebrow">Aprende de quien lo hace cada día</span>
+<!-- 7. AUTORA (sin foto) -->
+<section class="gx-author" id="sobre" aria-labelledby="t-teacher">
+  <div class="wrap-narrow center">
+    <span class="gx-eyebrow">Quién la escribe</span>
     <h2 id="t-teacher">Jenny Briggs, <em>cosmiatra especialista en postoperatorio</em></h2>
-    <div class="stats author-facts" data-if="marca.aniosExperiencia">
-      <div><b data-cfg="marca.aniosExperiencia"></b><small>años de trayectoria en cosmiatría</small></div>
-    </div>
-    <p style="margin-top:18px"><strong>Ha acompañado en su cabina a pacientes en recuperación postoperatoria</strong> y forma a otras profesionales para que atiendan el postoperatorio con criterio.</p>
-    <p>No es teoría: es la forma de trabajar que aplica en cada visita, ahora escrita para que la tengas a mano en tu propia consulta.</p>
+    <p data-if="marca.aniosExperiencia"><strong><span data-cfg="marca.aniosExperiencia"></span> años de trayectoria en cosmiatría.</strong></p>
+    <p>Ha acompañado en su cabina a pacientes en recuperación postoperatoria y forma a otras profesionales para que atiendan el postoperatorio con criterio. Esta guía es su forma de trabajar, escrita para que la tengas a mano en tu propia consulta.</p>
     <p><a class="link" href="https://www.instagram.com/ctra_jennybriggs/" target="_blank" rel="noopener"><span data-cfg="marca.instagram" data-format="handle"></span> en Instagram</a></p>
   </div>
 </section>
 
-<!-- OFERTA -->
-<section id="oferta" aria-labelledby="t-buy">
+<!-- 8. OFERTA -->
+<section class="gx-dark gx-offer" id="oferta" aria-labelledby="t-buy">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Oferta</span><h2 id="t-buy">Empieza hoy a trabajar con método</h2></div>
-    <div class="offer">
-      <figure class="media contain r-1 offer-img"><img src="/assets/img/guia/portada.jpg" alt="Portada de la Guía para un buen postoperatorio" width="794" height="992" loading="lazy"></figure>
-      <span class="price-old" data-if="guia.precioAntes"><span data-cfg="guia.precioAntes" data-format="price"></span></span>
-      <span class="price-now"><span data-cfg="guia.precio" data-format="price"></span></span>
-      <p class="price-note">Pago único · USD</p>
-      <ul class="check">
-        <li>Ebook en PDF de 36 páginas, 18 capítulos ilustrados</li>
-        <li>Fichas imprimibles A4 para tu consulta</li>
-        <li>Casos de criterio, preguntas frecuentes y bibliografía</li>
-        <li>Acceso inmediato en tu correo</li>
-        <li>Garantía de 7 días</li>
-      </ul>
-      <a class="btn btn-gold btn-block btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Comprar ahora</a>
-      <p class="price-note" style="margin-top:12px">Pago seguro con Hotmart: tarjeta o PayPal.</p>
-    </div>
-    <div class="guarantee" style="margin-top:32px">
-      <div class="seal"><b>7</b>días</div>
-      <div><h3>Garantía de 7 días</h3><p class="muted">Si la guía no es lo que esperabas, tienes 7 días para pedir tu reembolso a través de Hotmart.</p></div>
+    <div class="gx-offer-card">
+      <figure class="gx-offer-img"><img src="/assets/img/guia/portada.jpg" alt="Portada de la Guía para un buen postoperatorio" width="794" height="992" loading="lazy"></figure>
+      <div class="gx-offer-body">
+        <span class="gx-eyebrow">Oferta</span>
+        <h2 id="t-buy">Empieza hoy a trabajar <em>con método</em></h2>
+        <ul class="gx-checks">
+          <li>Ebook en PDF de 36 páginas, 18 capítulos ilustrados</li>
+          <li>Fichas imprimibles A4 para tu consulta</li>
+          <li>Casos de criterio, preguntas frecuentes y bibliografía</li>
+          <li>Acceso inmediato en tu correo</li>
+        </ul>
+        <div class="gx-offer-price">
+          <span class="price-old" data-if="guia.precioAntes"><span data-cfg="guia.precioAntes" data-format="price"></span></span>
+          <b><span data-cfg="guia.precio" data-format="price"></span></b><small>Pago único · USD</small>
+        </div>
+        <a class="btn btn-gold btn-lg btn-block" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Comprar ahora <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <p class="gx-secure">Pago seguro con Hotmart: tarjeta o PayPal.</p>
+        <div class="gx-guarantee"><div class="seal"><b>7</b>días</div><p><strong>Garantía de 7 días.</strong> Si la guía no es lo que esperabas, pides tu reembolso a través de Hotmart.</p></div>
+      </div>
     </div>
     <p class="disclaimer center">Material educativo para profesionales. No reemplaza las indicaciones del cirujano ni del equipo tratante, ni amplía las competencias de tu título: verifica siempre la normativa de tu país.</p>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="alt" id="faq" aria-labelledby="t-faq">
+<!-- 9. FAQ -->
+<section class="gx-faq" id="faq" aria-labelledby="t-faq">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Dudas</span><h2 id="t-faq">Preguntas frecuentes</h2></div>
+    <div class="sec-head"><span class="gx-eyebrow">Dudas</span><h2 id="t-faq">Preguntas frecuentes</h2></div>
     <div class="faq">
-        <details><summary>¿Cómo recibo el ebook?</summary><p>Apenas se apruebe el pago, Hotmart te envía un correo con el acceso para descargar el PDF.</p></details>
-        <details><summary>¿Puedo imprimirlo?</summary><p>Sí. Puedes imprimir las fichas para tus propios registros de atención. El archivo es de uso personal: no se puede revender ni compartir.</p></details>
-        <details><summary>¿Sirve si soy de otro país?</summary><p>Sí. Puedes comprarlo desde cualquier país; Hotmart convierte el precio a tu moneda. Recuerda revisar qué permite la normativa de tu país a tu profesión.</p></details>
-        <details><summary>¿Es lo mismo que el curso de postoperatorio?</summary><p>No. La guía es tu material de consulta escrito, con fichas y checklist para usar en cabina. El curso es la formación en video con Jenny, para quien quiera profundizar.</p></details>
-        <details><summary>¿Y si no me sirve?</summary><p>Tienes garantía de 7 días: si no es lo que esperabas, solicitas el reembolso a través de Hotmart.</p></details>
-        <details><summary>Mi tarjeta fue rechazada, ¿qué hago?</summary><p>Activa las compras internacionales o en línea con tu banco, prueba con PayPal, o escríbenos por WhatsApp y te ayudamos.</p></details>
-        </div>
-  </div>
-</section>
-
-<!-- CIERRE -->
-<section class="tone center" aria-labelledby="t-final">
-  <div class="wrap-narrow">
-    <span class="eyebrow">Decide hoy</span>
-    <h2 id="t-final">Tu próxima paciente operada merece <em>una profesional segura.</em></h2>
-    <p class="muted">Por <span data-cfg="guia.precio" data-format="price"></span> tienes el método de Jenny en tu correo al instante, y 7 días para comprobar que te sirve.</p>
-    <div class="cta-mid">
-      <a class="btn btn-gold btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero la guía · <span data-cfg="guia.precio" data-format="price"></span></a>
-      <p class="small muted">Descarga inmediata · Garantía de 7 días · Pago seguro con Hotmart</p>
+      <details><summary>¿Cómo recibo el ebook?</summary><p>Apenas se apruebe el pago, Hotmart te envía un correo con el acceso para descargar el PDF.</p></details>
+      <details><summary>¿Puedo imprimirlo?</summary><p>Sí. Puedes imprimir las fichas para tus propios registros de atención. El archivo es de uso personal: no se puede revender ni compartir.</p></details>
+      <details><summary>¿Sirve si soy de otro país?</summary><p>Sí. Puedes comprarlo desde cualquier país; Hotmart convierte el precio a tu moneda. Recuerda revisar qué permite la normativa de tu país a tu profesión.</p></details>
+      <details><summary>¿Es lo mismo que el curso de postoperatorio?</summary><p>No. La guía es tu material de consulta escrito, con fichas y checklist para usar en cabina. El curso es la formación en video con Jenny, para quien quiera profundizar.</p></details>
+      <details><summary>¿Y si no me sirve?</summary><p>Tienes garantía de 7 días: si no es lo que esperabas, solicitas el reembolso a través de Hotmart.</p></details>
+      <details><summary>Mi tarjeta fue rechazada, ¿qué hago?</summary><p>Activa las compras internacionales o en línea con tu banco, prueba con PayPal, o escríbenos por WhatsApp y te ayudamos.</p></details>
     </div>
   </div>
 </section>
 
+<!-- 10. CIERRE -->
+<section class="gx-dark gx-final" aria-labelledby="t-final">
+  <div class="gx-arcs" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap-narrow center">
+    <h2 id="t-final">Tu próxima paciente operada merece <em>una profesional segura.</em></h2>
+    <p>Por <span data-cfg="guia.precio" data-format="price"></span> tienes el método de Jenny en tu correo al instante, y 7 días para comprobar que te sirve.</p>
+    <a class="btn btn-gold btn-lg" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero la guía · <span data-cfg="guia.precio" data-format="price"></span> <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</section>
 </main>
 
 <footer class="site-footer">
@@ -241,7 +239,7 @@
   </div>
 </footer>
 
-<div class="sticky-cta" data-after=".guia-hero" data-hide-at="#oferta">
+<div class="sticky-cta" data-after=".gx-hero" data-hide-at="#oferta">
   <div><small>Guía para un buen postoperatorio</small><b><span data-cfg="guia.precio" data-format="price"></span></b></div>
   <a class="btn btn-gold" data-href="guia.checkout" data-utm data-track="InitiateCheckout" data-track-params='{"content_name":"Guia para un buen postoperatorio","value":"cfg:guia.precio"}'>Quiero la guía</a>
 </div>
