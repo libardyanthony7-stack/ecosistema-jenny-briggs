@@ -330,6 +330,9 @@
           data[el.name] = v;
         });
         if (problem) { if (err) err.textContent = problem; return; }
+        /* Trampa antispam: un campo oculto name="_hp" que solo llenan los robots */
+        if (data._hp) { form.classList.add('is-hidden'); return; }
+        delete data._hp;
         if (err) err.textContent = '';
         var btn = $('[type=submit]', form);
         if (btn) { btn.disabled = true; btn.setAttribute('aria-busy', 'true'); }

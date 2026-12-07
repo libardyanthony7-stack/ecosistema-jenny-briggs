@@ -52,7 +52,7 @@ window.JB_CONFIG = {
 
   /* --- Captura de leads (etapa 4) ------------------------------------- */
   leads: {
-    webhook: '',                            // [Pendiente] URL de la Web App de Google Apps Script
+    webhook: 'https://script.google.com/macros/s/AKfycbwJFuemNROWNLfXpQ7wfeIXl79oYUWn3AqURDu-zteduRUJcUUn6RDtUMBeNsI/exec', // Web App de Google Apps Script (ver docs/leads-google-sheets.md)
     respaldoLocal: true                     // guarda copia en el navegador si el webhook falla
   },
 
