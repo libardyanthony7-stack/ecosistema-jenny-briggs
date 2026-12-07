@@ -20,3 +20,10 @@
   for = "/base/*"
   [headers.values]
     X-Robots-Tag = "noindex"
+
+# TEMPORAL (hasta la etapa 3): la raíz muestra la página de prueba.
+# Se borra cuando exista index.html de la home.
+[[redirects]]
+  from = "/"
+  to = "/base/"
+  status = 302
