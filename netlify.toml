@@ -10,10 +10,12 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "SAMEORIGIN"
 
+# Sin caché larga: Netlify revalida cada archivo, así un cambio en
+# config.js (precios, links, fechas) se ve al instante en todas las páginas.
 [[headers]]
   for = "/assets/*"
   [headers.values]
-    Cache-Control = "public, max-age=3600"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 # La página de prueba de la etapa 2 no se indexa
 [[headers]]
