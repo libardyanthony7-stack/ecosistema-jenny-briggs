@@ -35,6 +35,9 @@ window.JB_CONFIG = {
     mensajes: {                             // texto prellenado de cada botón
       general:   'Hola Jenny, quiero más información',
       spa:       'Hola Jenny, quiero agendar en el spa',
+      paquete:   'Hola Jenny, quiero el paquete postoperatorio ',
+      fajas:     'Hola Jenny, quiero pedir la faja ',
+      tratamiento:'Hola Jenny, quiero información sobre el tratamiento: ',
       drenajes:  'Hola Jenny, quiero agendar drenajes linfáticos',
       valoracion:'Hola Jenny, compré la guía de postoperatorio y quiero una valoración',
       guia:      'Hola Jenny, tengo dudas sobre la guía de postoperatorio',
@@ -54,6 +57,23 @@ window.JB_CONFIG = {
   leads: {
     webhook: 'https://script.google.com/macros/s/AKfycbwJFuemNROWNLfXpQ7wfeIXl79oYUWn3AqURDu-zteduRUJcUUn6RDtUMBeNsI/exec', // Web App de Google Apps Script (ver docs/leads-google-sheets.md)
     respaldoLocal: true                     // guarda copia en el navegador si el webhook falla
+  },
+
+  /* --- Spa y drenajes (página /spa/) --------------------------------- */
+  spa: {
+    // Fotos y videos de la web anterior. Si subes los archivos a assets/img/spa/,
+    // cambia esto por '' y ajusta las rutas en spa/index.html.
+    medios: 'https://jennybriggs.netlify.app',
+    paquetes: {
+      basic:   { nombre: 'Recovery Basic', precio: 200 },
+      gold:    { nombre: 'Recovery Gold',  precio: 400 },
+      premium: { nombre: 'Gold Premium',   precio: 600 }
+    },
+    fajas: {
+      sinMangas: { nombre: 'Faja sin mangas', precio: 120 },
+      conMangas: { nombre: 'Faja con mangas', precio: 140 },
+      tallas: 'XS · S · M · L · XL · XXL'
+    }
   },
 
   /* --- 1. Ebook: Guía para un buen postoperatorio --------------------- */

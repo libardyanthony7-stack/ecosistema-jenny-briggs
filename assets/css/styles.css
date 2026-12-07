@@ -451,3 +451,16 @@ body.p-ases .boot .btn{margin-top:0}
 body.p-ases .table-wrap tbody th{font-family:var(--f-texto);font-size:.92rem;font-weight:600;text-align:left}
 
 .table-hint{text-align:center;margin:-6px 0 10px}@media(min-width:640px){.table-hint{display:none}}
+
+/* ===== Spa y drenajes (/spa/) ===== */
+body.p-spa .plans .card{gap:12px}
+body.p-spa .plans .price-tag{font-size:2rem}
+body.p-spa .treat a.card{color:inherit;text-decoration:none;transition:transform .2s,box-shadow .2s}
+body.p-spa .treat a.card:hover{transform:translateY(-3px)}
+body.p-spa .treat .link{color:var(--dorado);font-weight:600;font-size:.92rem}
+body.p-spa .faja-demo{margin-top:36px;align-items:center}
+body.p-spa .faja-demo .media{max-width:340px;width:100%;margin:0 auto}
+body.p-spa .videos .media{max-width:340px;width:100%;margin:0 auto}
+body.p-spa .media video{background:#2B2321}
+body.p-spa .hero h1 em{display:inline;font-size:inherit;font-weight:inherit;margin:0}
+body.p-spa .hero .lead{margin-top:14px}

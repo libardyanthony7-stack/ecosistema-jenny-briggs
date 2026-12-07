@@ -215,6 +215,16 @@
       if (/^https?:/.test(url) && url.indexOf(location.host) < 0) { el.target = '_blank'; el.rel = 'noopener'; }
     });
 
+    /* Medios externos: <img data-media="/images/x.jpg"> o <video data-media="/v.mp4" data-poster="/p.jpg">
+       La base sale de spa.medios (o de data-media-base). Sin base, se quita y queda el placeholder. */
+    $$('[data-media]', root).forEach(function (el) {
+      var base = get(el.getAttribute('data-media-base') || 'spa.medios');
+      if (isPending(base)) { el.parentNode && el.parentNode.removeChild(el); return; }
+      base = String(base).replace(/\/$/, '');
+      el.setAttribute('src', base + el.getAttribute('data-media'));
+      if (el.hasAttribute('data-poster')) el.setAttribute('poster', base + el.getAttribute('data-poster'));
+    });
+
     /* Correo: <a data-mailto="marca.email"> (se oculta si falta) */
     $$('[data-mailto]', root).forEach(function (el) {
       var mail = get(el.getAttribute('data-mailto'));
