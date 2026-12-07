@@ -307,3 +307,20 @@ body.has-sticky .wa-float{bottom:96px}
 .route-steps li b{font-size:1rem}
 .spa-box{margin-top:24px;padding:20px;border-radius:var(--r);background:var(--crema-2)}
 .spa-box p{color:var(--texto-2);font-size:.95rem}
+
+/* --- Clase gratis --- */
+.clase-hero .tag{margin-bottom:0}
+.clase-hero h1{margin:16px 0 14px}
+.clase-hero .when{margin-top:24px;text-align:center}
+.clase-hero .when-date{font:600 1.15rem var(--f-titulo);color:var(--texto);margin-top:6px}
+.clase-hero .when-topic{margin-top:2px}
+.clase-hero .cd-ended{margin:12px 0;color:var(--texto-2)}
+#registro .success{padding:20px 0}
+#registro .ok-actions{margin-top:20px;padding:0}
+#registro .ok-actions .btn{margin-top:12px}
+#registro .ok-actions p{margin-top:16px}
+.steps .card.item{flex-direction:row;align-items:flex-start}
+
+/* --- Contraste del checkbox en cajas oscuras --- */
+.lead-box .check-line,.dark .check-line{color:#D9CCC5}
+.lead-box .check-line a,.dark .check-line a{color:#fff}
