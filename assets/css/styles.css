@@ -450,3 +450,4 @@ body.p-ases .boot .btn{margin-top:0}
 @media(min-width:760px){body.p-ases .boot{flex-direction:row;align-items:center;justify-content:space-between}}
 body.p-ases .table-wrap tbody th{font-family:var(--f-texto);font-size:.92rem;font-weight:600;text-align:left}
 
+.table-hint{text-align:center;margin:-6px 0 10px}@media(min-width:640px){.table-hint{display:none}}
