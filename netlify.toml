@@ -1,0 +1,22 @@
+# Netlify: sitio estático, sin build. La carpeta raíz se publica tal cual.
+[build]
+  publish = "."
+
+# Cabeceras básicas de seguridad y caché
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# La página de prueba de la etapa 2 no se indexa
+[[headers]]
+  for = "/base/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
