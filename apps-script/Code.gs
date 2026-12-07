@@ -33,7 +33,7 @@ var FORMULARIOS = {
   'clase':              { producto: 'Clase gratis',             etapa: 'Registrado en la clase gratis', ruta: 'Profesional' },
   'asesoria-paciente':  { producto: 'Asesoría paciente',        etapa: 'Solicitud', ruta: 'Paciente' },
   'asesoria-profesional': { producto: 'Asesoría profesional',   etapa: 'Solicitud', ruta: 'Profesional' },
-  'guia':               { producto: 'Ebook',                    etapa: 'Nuevo lead', ruta: 'Paciente' },
+  'guia':               { producto: 'Ebook',                    etapa: 'Nuevo lead', ruta: 'Profesional' },
   'curso':              { producto: 'Curso',                    etapa: 'Nuevo lead', ruta: 'Profesional' },
   'pro':                { producto: 'Servicios profesionales',  etapa: 'Nuevo lead', ruta: 'Profesional' },
   'prueba':             { producto: 'Prueba del sistema',       etapa: 'Prueba' }

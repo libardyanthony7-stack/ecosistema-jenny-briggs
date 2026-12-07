@@ -61,12 +61,8 @@ window.JB_CONFIG = {
     nombre: 'Guía para un buen postoperatorio',
     precio: 15,
     precioAntes: null,                      // [Pendiente] precio tachado, solo si es real
-    checkout: 'https://pay.hotmart.com/Y108409511M',
-    upsell: {                               // oferta en /guia/gracias/
-      nombre: 'Valoración postoperatoria',
-      precio: null,                         // [Pendiente]
-      link: ''                              // vacío = va a WhatsApp con el mensaje "valoracion"
-    }
+    checkout: 'https://pay.hotmart.com/Y108409511M'
+    // /guia/gracias/ ofrece el curso (ruta profesional)
   },
 
   /* --- 4. Curso grabado de postoperatorio ----------------------------- */

@@ -14,7 +14,7 @@ Sitio estático (HTML + CSS + JS, sin build) para ctrajennybriggs.com.
 |---|---|
 | `/` | Home: Soy paciente / Soy profesional |
 | `/guia/` | Ebook Guía para un buen postoperatorio |
-| `/guia/gracias/` | Gracias + upsell de valoración |
+| `/guia/gracias/` | Gracias + oferta del curso (ruta profesional) |
 | `/clase-gratis/` | Capacitación gratuita por Zoom |
 | `/curso/` | Curso grabado de postoperatorio |
 | `/asesoria/` | Asesorías personalizadas |
