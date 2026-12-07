@@ -24,6 +24,8 @@ window.JB_CONFIG = {
     tiktok: '',                             // [Pendiente] usuario sin @
     email: '',                              // [Pendiente] correo de contacto (privacidad)
     aniosExperiencia: null,                 // [Pendiente] número real, ej. 7. Vacío = no se muestra la cifra
+    asistentesCurso: null,                  // [Pendiente] número real de asistentes del último curso presencial. Vacío = no se muestra
+    testimoniosListos: null,                // [Pendiente] true cuando haya testimonios reales cargados en la home
     direccionSpa: ''                        // [Pendiente] solo se muestra en el bloque del spa, si lo autorizas
   },
 

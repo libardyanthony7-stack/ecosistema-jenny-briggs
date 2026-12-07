@@ -221,7 +221,7 @@ ul.cross li::before{content:"✕";position:absolute;left:0;top:0;color:var(--nud
 .form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--nude);border-color:transparent}
 .form .btn{margin-top:16px}
 .phone{display:flex}
-.phone span{display:flex;align-items:center;padding:0 14px;background:var(--crema-2);border:1px solid var(--linea);border-right:0;border-radius:var(--r-sm) 0 0 var(--r-sm);font-weight:600}
+.phone span{display:flex;align-items:center;padding:0 14px;background:var(--crema-2);color:var(--texto);border:1px solid var(--linea);border-right:0;border-radius:var(--r-sm) 0 0 var(--r-sm);font-weight:600}
 .phone input{border-radius:0 var(--r-sm) var(--r-sm) 0}
 .form-err{color:var(--error);font-size:.85rem;min-height:1.2em;margin-top:6px}
 .dark .form-err{color:#F3B9A8}
@@ -296,3 +296,14 @@ body.has-sticky .wa-float{bottom:96px}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* --- Home --- */
+.hero{padding:36px 0 52px}
+.hero h1 em{display:block;font-size:.55em;font-weight:500;margin-top:6px}
+.hero .proof{margin:20px 0 24px}
+.route-grid{display:grid;gap:12px}
+@media(min-width:560px){.route-grid{grid-template-columns:1fr 1fr}}
+.route-steps{margin:16px 0 0}
+.route-steps li b{font-size:1rem}
+.spa-box{margin-top:24px;padding:20px;border-radius:var(--r);background:var(--crema-2)}
+.spa-box p{color:var(--texto-2);font-size:.95rem}
