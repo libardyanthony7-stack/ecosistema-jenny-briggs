@@ -324,3 +324,129 @@ body.has-sticky .wa-float{bottom:96px}
 /* --- Contraste del checkbox en cajas oscuras --- */
 .lead-box .check-line,.dark .check-line{color:#D9CCC5}
 .lead-box .check-line a,.dark .check-line a{color:#fff}
+
+/* --- Guía (ebook) y gracias: body.p-guia --- */
+/* --- Guía (ebook) y gracias --- */
+body.p-guia .media.r-45{aspect-ratio:4/5}
+body.p-guia .guia-hero{padding:32px 0 48px}
+body.p-guia .guia-hero h1 em{display:block}
+body.p-guia .guia-hero .hero-book{max-width:380px;width:100%;margin:0 auto;box-shadow:var(--sh-lg)}
+body.p-guia .guia-hero .chips span{font-size:.82rem}
+body.p-guia .price-line{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+body.p-guia .price-big{display:block;font:600 2.6rem/1 var(--f-titulo)}
+body.p-guia .price-line .btn{flex:1 1 240px}
+body.p-guia .trust{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.85rem;color:var(--texto-2)}
+body.p-guia .trust li::before{content:"✓ ";color:var(--dorado)}
+@media(max-width:759px){body.p-guia .guia-hero .hero-book{order:-1;max-width:260px}}
+body.p-guia .facts-strip{padding:22px 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
+body.p-guia .facts-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;text-align:center}
+body.p-guia .facts-strip b{display:block;font:600 1.7rem/1.1 var(--f-titulo);color:var(--dorado-osc)}
+body.p-guia .facts-strip span{font-size:.82rem;color:var(--texto-2)}
+@media(min-width:760px){body.p-guia .facts-strip .wrap{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}}
+body.p-guia .qs li{font-size:1.02rem}
+body.p-guia .answer{font-family:var(--f-titulo);font-style:italic;font-size:1.15rem;color:var(--dorado-osc)}
+body.p-guia .chapters{list-style:none;counter-reset:cap;display:grid;grid-template-columns:1fr;gap:8px;margin-bottom:28px}
+body.p-guia .chapters li{counter-increment:cap;display:flex;gap:12px;align-items:center;background:var(--crema);border:1px solid var(--linea);border-radius:var(--r-sm);padding:10px 14px;font-size:.95rem}
+body.p-guia .chapters li::before{content:counter(cap,decimal-leading-zero);font:700 .95rem var(--f-titulo);color:var(--dorado-osc)}
+@media(min-width:560px){body.p-guia .chapters{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){body.p-guia .chapters{grid-template-columns:repeat(3,1fr)}}
+body.p-guia .extras .card{background:var(--crema)}
+body.p-guia .pages{margin-top:36px;align-items:start}
+body.p-guia .pages figure{text-align:center}
+body.p-guia .pages .media{box-shadow:var(--sh)}
+body.p-guia .cta-mid{margin-top:32px}
+body.p-guia .cta-mid .btn{max-width:100%}
+body.p-guia .cta-mid p{margin-top:10px}
+body.p-guia .author-facts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+body.p-guia .offer-img{max-width:200px;margin:0 auto 18px}
+body.p-guia .offer .btn{margin-top:6px}
+body.p-guia .guarantee .seal{flex:0 0 84px}
+body.p-guia .gracias-hero{padding:48px 0 40px}
+body.p-guia .gracias-hero h1{margin:6px 0 14px}
+body.p-guia .ok-badge{width:72px;height:72px;border-radius:50%;background:var(--dorado);color:#fff;font-size:2rem;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+body.p-guia .upsell h2{font-size:clamp(1.5rem,5vw,2rem)}
+body.p-guia .upsell ul{margin:16px 0}
+body.p-guia .upsell .price-tag{text-align:center}
+body.p-guia .upsell .btn{margin-top:14px}
+@media(max-width:380px){body.p-guia .btn{padding:14px 16px}}
+body.p-guia .next-step .eyebrow{color:var(--nude-claro)}
+body.p-guia .next-step h2{color:#fff}
+body.p-guia .guia-hero .tag{display:inline-block}
+@media(max-width:759px){body.p-guia .guia-hero .hero-book{max-width:200px}}
+body.p-guia .pages .media{aspect-ratio:794/1123}
+@media(max-width:759px){body.p-guia .pages figure{max-width:300px;margin:0 auto}}
+
+/* --- Curso: body.p-curso --- */
+/* --- Curso grabado (/curso/) --- */
+body.p-curso .curso-hero{text-align:center;padding:28px 0 52px}
+body.p-curso .curso-hero h1{margin:14px 0 14px}
+body.p-curso .curso-hero .lead{max-width:620px;margin:0 auto 24px}
+body.p-curso .curso-hero .vsl{margin-bottom:22px}
+body.p-curso .curso-hero .btn-row{justify-content:center}
+body.p-curso .curso-hero .hero-alt{margin-top:16px;font-size:.92rem}
+body.p-curso .curso-hero .proof{justify-content:center;margin-top:22px}
+body.p-curso .curso-hero .proof div{display:block}
+body.p-curso .vsl-ph span{padding:0 16px;text-align:center}
+body.p-curso .step-n{font:600 2rem/1 var(--f-titulo);color:var(--dorado-osc);margin-bottom:8px}
+body.p-curso .temario .faq summary span.tag{display:block;margin:0 0 4px;width:fit-content}
+body.p-curso .temario .faq ul{padding:0 22px 18px 40px;color:var(--texto-2)}
+body.p-curso .temario .faq li+li{margin-top:4px}
+body.p-curso .temario .faq details>div{padding:0}
+body.p-curso .bono .tag{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+body.p-curso .bono .pending{font-size:.8em;letter-spacing:0;text-transform:none}
+body.p-curso .fit h3{margin-bottom:12px}
+body.p-curso .offer .eyebrow{margin-bottom:6px}
+body.p-curso .offer .pending{white-space:normal}
+body.p-curso .offer-price{margin:6px 0 2px}
+body.p-curso .offer-cd{margin-top:14px}
+body.p-curso .offer-cd>p{font-weight:600}
+body.p-curso .offer-cd.ended>p:first-child{display:none}
+body.p-curso .offer-cd .cd-ended{margin:12px 0;font-weight:600;color:var(--texto-2)}
+body.p-curso .offer .btn-stack{display:grid;gap:10px;margin-top:20px}
+body.p-curso .offer .secure{margin-top:12px}
+body.p-curso .guarantee h3{margin-bottom:4px}
+body.p-curso .sec-undecided{text-align:center}
+body.p-curso .sec-undecided p{max-width:520px;margin:0 auto 16px}
+body.p-curso .sec-undecided .btn-row{justify-content:center}
+body.p-curso .about-curso p{margin-top:12px}
+body.p-curso .proof-slot{border:1px dashed var(--dorado);border-radius:var(--r);padding:20px;text-align:center;background:#FFFBF0}
+body.p-curso .faq-wa{text-align:center;margin-top:28px}
+body.p-curso .faq-wa p{margin-bottom:12px}
+@media(max-width:420px){body.p-curso .guarantee{flex-direction:column;text-align:center}}
+
+/* --- Asesoría y profesionales: body.p-ases --- */
+/* --- Asesorías y Profesionales (parte para unir a styles.css) --- */
+body.p-ases .ases-photo{margin:28px auto 0;max-width:520px}
+body.p-ases .offer-card{margin-top:20px}
+body.p-ases .offer-card h3{font-size:1.4rem;margin-bottom:8px}
+body.p-ases .offer-card ul{margin-top:14px}
+body.p-ases #panel-paciente[role=tabpanel],body.p-ases #panel-profesional[role=tabpanel]{margin-top:4px}
+body.p-ases .quiz-card{padding:24px 20px}
+body.p-ases .quiz-card h2{font-size:1.6rem}
+body.p-ases .quiz-card h3{outline:none}
+body.p-ases .qgroup{margin-top:14px}
+body.p-ases .q-label{font-weight:600;font-size:.95rem;margin:0 0 8px;outline:none}
+body.p-ases .q-nav{display:flex;gap:10px;margin-top:8px}
+body.p-ases .q-nav .btn{flex:1;margin-top:0}
+body.p-ases .q-result{text-align:center;padding:8px 0}
+body.p-ases .q-result .ok{width:64px;height:64px;border-radius:50%;background:var(--dorado);color:#fff;font-size:1.8rem;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+body.p-ases .q-result .btn{margin-top:14px}
+body.p-ases .q-result .price-tag{margin:14px 0 0}
+body.p-ases #q-contact h3{font-size:1.15rem;margin-bottom:4px;outline:none}
+
+/* Profesionales */
+body.p-ases .angles .card h3{font-size:1.2rem}
+body.p-ases .hero-cta{justify-content:center;margin-top:24px}
+body.p-ases .cat-grid{align-items:stretch}
+body.p-ases .cat-grid .card .media{margin:-8px -8px 16px}
+body.p-ases .cat-grid .card h3{font-size:1.3rem}
+body.p-ases .cat-grid .card ul.check{margin-top:10px;font-size:.93rem}
+body.p-ases .cat-grid .card .meta{list-style:none;margin-top:12px;display:grid;gap:4px;font-size:.9rem;color:var(--texto-2)}
+body.p-ases .cat-grid .card .meta b{color:var(--texto)}
+@media(min-width:760px){body.p-ases .cat-grid .card.featured:last-child{grid-column:1/-1}}
+body.p-ases .boot{margin-top:20px;flex-direction:column;gap:12px;align-items:flex-start}
+body.p-ases .boot h3{margin-bottom:4px}
+body.p-ases .boot .btn{margin-top:0}
+@media(min-width:760px){body.p-ases .boot{flex-direction:row;align-items:center;justify-content:space-between}}
+body.p-ases .table-wrap tbody th{font-family:var(--f-texto);font-size:.92rem;font-weight:600;text-align:left}
+

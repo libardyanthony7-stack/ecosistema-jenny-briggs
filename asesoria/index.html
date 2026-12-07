@@ -3,8 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Asesorías personalizadas | Jenny Briggs</title>
-<meta name="robots" content="noindex">
+<title>Asesorías personalizadas de postoperatorio | Jenny Briggs</title>
+<meta name="description" content="Asesoría 1 a 1 para pacientes en recuperación postoperatoria y mentoría para profesionales de la estética. Responde unas preguntas y agenda tu valoración.">
+<link rel="canonical" href="https://ctrajennybriggs.com/asesoria/">
+<meta property="og:title" content="Asesorías personalizadas de postoperatorio | Jenny Briggs">
+<meta property="og:description" content="Plan de recuperación para pacientes y mentoría 1 a 1 para profesionales. Aplica a tu cupo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ctrajennybriggs.com/asesoria/">
+<meta property="og:locale" content="es_EC">
+<meta property="og:image" content="https://ctrajennybriggs.com/assets/img/portada-guia.jpg">
 <meta name="theme-color" content="#F7F1EC">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,33 +19,148 @@
 <link rel="stylesheet" href="/assets/css/styles.css">
 <script src="/assets/js/config.js"></script>
 <script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/asesoria.js" defer></script>
 </head>
-<body>
-<!-- PÁGINA PROVISIONAL: se reemplaza en la etapa 8 del plan -->
-<header class="topbar"><div class="wrap">
-  <a href="/" class="logo">Jenny Briggs<small>Cosmiatra</small></a>
-  <a class="btn btn-gold" href="/">Inicio</a>
-</div></header>
-<main>
-<section><div class="wrap-narrow center">
-  <span class="eyebrow">Pacientes y profesionales</span>
-  <h1 style="font-size:clamp(2rem,7vw,3rem)">Asesoría <em>personalizada</em></h1>
-  <p class="lead" style="margin:16px 0 28px">Acompañamiento uno a uno para tu postoperatorio o para llevar tu práctica profesional al siguiente nivel.</p>
-  <div class="btn-row" style="justify-content:center"><a class="btn btn-wa btn-lg" data-wa="asesoria">Solicitar mi asesoría</a></div>
-  <p class="small muted" style="margin-top:28px">Estamos preparando esta página. Mientras tanto, escríbenos y te atendemos personalmente.</p>
-</div></section>
-<section class="alt"><div class="wrap">
-  <div class="next-step">
-    <span class="eyebrow">Sigue explorando</span>
-    <h2>¿Aún no te operas?</h2>
-    <div class="btn-row"><a class="btn" href="/guia/">Empieza con la guía</a><a class="btn btn-line" href="/">Volver al inicio</a></div>
+<body class="p-ases">
+
+<header class="topbar">
+  <div class="wrap">
+    <a href="/" class="logo">Jenny Briggs<small>Cosmiatra</small></a>
+    <ul>
+      <li><a href="#rutas">Pacientes y profesionales</a></li>
+      <li><a href="#aplicar">Aplicar</a></li>
+    </ul>
+    <a class="btn btn-gold" href="#aplicar">Aplicar</a>
   </div>
-</div></section>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap-narrow center">
+    <span class="tag">Asesorías 1 a 1 · Cupos limitados</span>
+    <h1>Tu cirugía es única, <em>tu recuperación también</em></h1>
+    <p class="lead">Acompañamiento personalizado con Jenny Briggs, cosmiatra especialista en postoperatorio<span data-if="marca.aniosExperiencia"> con <span data-cfg="marca.aniosExperiencia"></span> años de experiencia</span>.</p>
+    <figure class="media r-1610 ases-photo" data-ph="Foto: cabina"></figure>
+  </div>
+</section>
+
+<!-- RUTAS -->
+<section class="alt" id="rutas">
+  <div class="wrap-narrow">
+    <div class="sec-head"><span class="eyebrow">Elige tu ruta</span><h2>¿Para quién es la asesoría?</h2></div>
+    <div class="tabs" role="tablist" aria-label="Tipo de asesoría">
+      <button class="tab" type="button" role="tab" id="tab-paciente" data-route="paciente" aria-selected="true" aria-controls="panel-paciente">Para pacientes</button>
+      <button class="tab" type="button" role="tab" id="tab-profesional" data-route="profesional" aria-selected="false" aria-controls="panel-profesional" tabindex="-1">Para profesionales</button>
+    </div>
+
+    <div id="panel-paciente" role="tabpanel" aria-labelledby="tab-paciente">
+      <div class="card offer-card">
+        <h3>Plan de recuperación postoperatoria personalizado</h3>
+        <p>No existe un protocolo genérico para tu cuerpo. Diseñamos tu plan según tu cirugía, tus tiempos y tu objetivo.</p>
+        <ul class="check">
+          <li>Valoración inicial y plan semana a semana</li>
+          <li>Drenajes linfáticos y cuidados según tu etapa</li>
+          <li>Seguimiento directo por WhatsApp</li>
+          <li>Prevención de fibrosis, seromas e irregularidades</li>
+        </ul>
+        <p class="price-tag"><small>Inversión</small><br><span data-cfg="asesoria.paciente.precio" data-format="price" data-pending="Pendiente"></span></p>
+      </div>
+    </div>
+
+    <div id="panel-profesional" role="tabpanel" aria-labelledby="tab-profesional" class="is-hidden">
+      <div class="card offer-card">
+        <h3>Mentoría 1 a 1 para profesionales</h3>
+        <p>Para cosmiatras y esteticistas que quieren especializarse en postoperatorio, cobrar más y dejar de competir por precio.</p>
+        <ul class="check">
+          <li>Diagnóstico de tu negocio y tu técnica</li>
+          <li>Protocolos clínicos aplicados en cabina</li>
+          <li>Estrategia para atraer pacientes de cirujanos</li>
+          <li>Sesiones privadas y acompañamiento continuo</li>
+        </ul>
+        <p class="price-tag"><small>Inversión</small><br><span data-cfg="asesoria.profesional.precio" data-format="price" data-pending="Pendiente"></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULARIO DE CALIFICACIÓN -->
+<section id="aplicar">
+  <div class="wrap-narrow">
+    <div class="card quiz-card">
+      <div id="quiz-intro">
+        <span class="eyebrow">Aplica a tu cupo</span>
+        <h2>Cuéntanos sobre ti</h2>
+        <div class="progress" id="q-progress" role="progressbar" aria-label="Avance del formulario" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="bar"></i></div>
+        <p class="small muted" id="q-count" aria-live="polite"></p>
+      </div>
+
+      <form id="quiz-form" class="form" novalidate>
+        <div id="q-pages"></div>
+        <div id="q-contact" class="is-hidden">
+          <h3 id="q-contact-title">Último paso: ¿cómo te contactamos?</h3>
+          <div class="sr-only" aria-hidden="true"><label>No llenar <input name="_hp" tabindex="-1" autocomplete="off"></label></div>
+          <label for="q-nombre">Nombre completo</label>
+          <input id="q-nombre" name="nombre" autocomplete="name" placeholder="Tu nombre">
+          <label for="q-wa">WhatsApp</label>
+          <div class="phone"><span>+593</span><input id="q-wa" name="whatsapp" type="tel" inputmode="numeric" data-cc="593" placeholder="99 123 4567" autocomplete="tel-national"></div>
+          <label class="check-line"><input type="checkbox" name="acepta"> <span>Acepto la <a href="/privacidad/">política de privacidad</a>.</span></label>
+          <p class="form-note">Tus datos solo se usan para responder a tu solicitud.</p>
+        </div>
+        <p class="form-err" id="q-err" role="alert"></p>
+        <div class="q-nav">
+          <button class="btn btn-line" type="button" id="q-prev">Atrás</button>
+          <button class="btn btn-gold" type="submit" id="q-next">Continuar</button>
+        </div>
+      </form>
+
+      <!-- RESULTADO: califica -->
+      <div id="res-ok" class="q-result is-hidden">
+        <div class="ok" aria-hidden="true">✓</div>
+        <h3>¡<span data-ases-name></span>, calificas para una asesoría!</h3>
+        <p class="muted">Elige el día y la hora de tu llamada de valoración. Los cupos son limitados.</p>
+        <p class="price-tag is-hidden" data-price-for="paciente"><small>Inversión</small><br><span data-cfg="asesoria.paciente.precio" data-format="price" data-pending="Pendiente"></span></p>
+        <p class="price-tag is-hidden" data-price-for="profesional"><small>Inversión</small><br><span data-cfg="asesoria.profesional.precio" data-format="price" data-pending="Pendiente"></span></p>
+        <a class="btn btn-line btn-block is-hidden" id="btn-pago">Pagar mi asesoría</a>
+        <a class="btn btn-gold btn-block btn-lg" id="btn-agenda" data-href="asesoria.agenda" data-utm data-fallback-wa="asesoria">Agendar mi llamada</a>
+      </div>
+
+      <!-- RESULTADO: no califica (profesional) -->
+      <div id="res-no" class="q-result is-hidden">
+        <h3>Gracias, <span data-ases-name></span></h3>
+        <p class="muted">Por ahora la mentoría 1 a 1 no es tu mejor siguiente paso, y está bien: puedes avanzar a tu ritmo con estos recursos pensados para empezar.</p>
+        <a class="btn btn-gold btn-block btn-lg" href="/curso/">Ver el curso grabado</a>
+        <a class="btn btn-line btn-block" href="/clase-gratis/">Reservar la clase gratis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGUIENTE ESCALÓN -->
+<section class="tone">
+  <div class="wrap">
+    <div class="next-step">
+      <span class="eyebrow">Tu siguiente paso</span>
+      <h2>¿Prefieres empezar por algo más corto?</h2>
+      <p>Si todavía quieres informarte antes de una asesoría, empieza por la guía de postoperatorio o por la clase gratis en vivo.</p>
+      <div class="btn-row"><a class="btn" href="/guia/">Ver la guía</a><a class="btn btn-line" href="/clase-gratis/">Clase gratis</a></div>
+    </div>
+  </div>
+</section>
 </main>
-<footer class="site-footer"><div class="wrap">
-  <a class="logo" href="/">Jenny Briggs<small>Cosmiatra</small></a>
-  <nav aria-label="Pie de página"><a href="/guia/">Guía</a><a href="/clase-gratis/">Clase gratis</a><a href="/curso/">Curso</a><a href="/asesoria/">Asesorías</a><a href="/profesionales/">Profesionales</a><a href="/privacidad/">Privacidad</a></nav>
-  <p>© <span data-year></span> Jenny Briggs · <span data-cfg="marca.especialidad"></span></p>
-</div></footer>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="/">Jenny Briggs<small>Cosmiatra</small></a>
+    <nav aria-label="Pie de página">
+      <a href="/guia/">Guía</a><a href="/clase-gratis/">Clase gratis</a><a href="/curso/">Curso</a>
+      <a href="/asesoria/">Asesorías</a><a href="/profesionales/">Profesionales</a><a href="/privacidad/">Privacidad</a>
+    </nav>
+    <p>© <span data-year></span> Jenny Briggs. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="asesoria" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
+
 </body>
 </html>

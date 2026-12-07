@@ -110,7 +110,8 @@ window.JB_CONFIG = {
     noCalifica: {
       situacion: ['Aún estoy estudiando'],
       ingreso:   ['Menos de $800'],
-      inversion: ['Aún no puedo invertir']
+      inversion: ['Aún no puedo invertir'],
+      experiencia: ['Menos de 1 año']
     }
   },
 
