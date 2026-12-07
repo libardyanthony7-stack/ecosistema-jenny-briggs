@@ -45,3 +45,9 @@ Para probar, agrega `?debug=1` a cualquier URL: aparece un panel con los eventos
 - Imagen para compartir: `assets/img/og-jennybriggs.jpg` (1200×630). La guía usa su portada.
 - Icono: `favicon.svg`.
 - `data-mailto="marca.email"` crea un enlace de correo (se oculta si falta el dato).
+
+## Hosting (desde el 7 dic 2026)
+- La web se sirve con **GitHub Pages** desde la rama `main` (archivo `CNAME` = ctrajennybriggs.com). Cada push publica en ~1 minuto.
+- El DNS sigue en Netlify DNS: A @ → 185.199.108.153 / .109 / .110 / .111 y CNAME www → libardyanthony7-stack.github.io.
+- `netlify.toml` ya no se usa (GitHub Pages no lee cabeceras ni redirecciones); se deja por si se vuelve a Netlify.
+- La web anterior (jennybriggs.netlify.app) sirve las fotos/videos de `spa.medios`.
