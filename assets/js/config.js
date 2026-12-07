@@ -61,6 +61,7 @@ window.JB_CONFIG = {
 
   /* --- Spa y drenajes (página /spa/) --------------------------------- */
   spa: {
+    landing: 'https://citas.ctrajennybriggs.com/',   // landing para agendar en el spa (botones del spa para pacientes)
     // Fotos y videos de la web anterior. Si subes los archivos a assets/img/spa/,
     // cambia esto por '' y ajusta las rutas en spa/index.html.
     medios: 'https://jennybriggs.netlify.app',
