@@ -22,7 +22,7 @@ window.JB_CONFIG = {
     dominio: 'https://ctrajennybriggs.com',
     instagram: 'ctra_jennybriggs',          // sin @
     tiktok: '',                             // [Pendiente] usuario sin @
-    email: '',                              // [Pendiente] correo de contacto (privacidad)
+    email: 'spajennybriggs@gmail.com',      // correo de contacto (privacidad)
     aniosExperiencia: null,                 // [Pendiente] número real, ej. 7. Vacío = no se muestra la cifra
     asistentesCurso: null,                  // [Pendiente] número real de asistentes del último curso presencial. Vacío = no se muestra
     testimoniosListos: null,                // [Pendiente] true cuando haya testimonios reales cargados en la home
@@ -124,7 +124,7 @@ window.JB_CONFIG = {
 
   /* --- Legal ---------------------------------------------------------- */
   legal: {
-    responsable: '',                        // [Pendiente] nombre legal del responsable de los datos
+    responsable: 'Jenny Briggs',            // responsable del tratamiento de datos
     actualizado: '2026-12-07'
   }
 };

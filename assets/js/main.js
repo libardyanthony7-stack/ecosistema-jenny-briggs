@@ -5,7 +5,7 @@
    Qué hace (todo se activa con atributos en el HTML, sin tocar JS):
    - Meta Pixel desde config (PageView, ViewContent, clics con data-track)
    - UTM: guarda el origen del visitante y lo pasa a Hotmart y al webhook
-   - data-cfg / data-href / data-wa / data-if: rellena datos desde config
+   - data-cfg / data-href / data-wa / data-mailto / data-if: rellena datos desde config
    - Formularios data-lead: validación, respaldo local, webhook y evento Lead
    - Cuenta regresiva, archivo .ics, video VSL, barra fija y animaciones
    - Modo prueba: agrega ?debug=1 a la URL para ver eventos y pendientes
@@ -51,7 +51,7 @@
     return '$' + (num % 1 === 0 ? num.toString() : num.toFixed(2));
   }
   function fmtDate(iso, style) {
-    var d = new Date(iso);
+    var d = /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(iso + "T12:00:00") : new Date(iso);
     if (isNaN(d)) return String(iso);
     var opts = { timeZone: TZ };
     if (style === 'date' || style === 'datetime') { opts.weekday = 'long'; opts.day = 'numeric'; opts.month = 'long'; }
@@ -213,6 +213,14 @@
       }
       el.setAttribute('href', el.hasAttribute('data-utm') ? withUtm(url) : url);
       if (/^https?:/.test(url) && url.indexOf(location.host) < 0) { el.target = '_blank'; el.rel = 'noopener'; }
+    });
+
+    /* Correo: <a data-mailto="marca.email"> (se oculta si falta) */
+    $$('[data-mailto]', root).forEach(function (el) {
+      var mail = get(el.getAttribute('data-mailto'));
+      if (isPending(mail)) { el.classList.add('is-hidden'); notePending(el.getAttribute('data-mailto'), 'correo'); return; }
+      el.setAttribute('href', 'mailto:' + mail);
+      if (!el.textContent.trim()) el.textContent = mail;
     });
 
     /* WhatsApp: <a data-wa="spa"> o data-wa="pro" data-wa-extra="Kit de protocolos" */

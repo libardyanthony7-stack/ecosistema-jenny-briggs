@@ -39,3 +39,9 @@ Para probar, agrega `?debug=1` a cualquier URL: aparece un panel con los eventos
 - Sin ciudad ("Guayaquil") ni fotos de Jenny en las secciones de autora.
 - Nada inventado: cifras, testimonios, bonos y credenciales van como `[placeholder]` hasta confirmarse.
 - Ningún texto va encima de fotos o del producto.
+
+## SEO y archivos del sitio (etapa 9)
+- `robots.txt` bloquea `/base/` y `/guia/gracias/`; `sitemap.xml` lista las páginas públicas (actualiza `lastmod` al cambiar textos).
+- Imagen para compartir: `assets/img/og-jennybriggs.jpg` (1200×630). La guía usa su portada.
+- Icono: `favicon.svg`.
+- `data-mailto="marca.email"` crea un enlace de correo (se oculta si falta el dato).
