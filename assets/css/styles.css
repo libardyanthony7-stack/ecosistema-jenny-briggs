@@ -339,7 +339,7 @@ body.p-guia .trust{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;font
 body.p-guia .trust li::before{content:"✓ ";color:var(--dorado)}
 @media(max-width:759px){body.p-guia .guia-hero .hero-book{order:-1;max-width:260px}}
 body.p-guia .facts-strip{padding:22px 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
-body.p-guia .facts-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;text-align:center}
+body.p-guia .facts-strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:12px;text-align:center}
 body.p-guia .facts-strip b{display:block;font:600 1.7rem/1.1 var(--f-titulo);color:var(--dorado-osc)}
 body.p-guia .facts-strip span{font-size:.82rem;color:var(--texto-2)}
 @media(min-width:760px){body.p-guia .facts-strip .wrap{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}}
@@ -464,3 +464,17 @@ body.p-spa .videos .media{max-width:340px;width:100%;margin:0 auto}
 body.p-spa .media video{background:#2B2321}
 body.p-spa .hero h1 em{display:inline;font-size:inherit;font-weight:inherit;margin:0}
 body.p-spa .hero .lead{margin-top:14px}
+
+/* Hero móvil: precio y botón arriba, portada más chica (auditoría 2026-12-07) */
+@media(max-width:759px){
+  body.p-guia .guia-hero{padding:20px 0 40px}
+  body.p-guia .guia-hero .hero-book{max-width:150px}
+  body.p-guia .guia-hero .stack{display:flex;flex-direction:column}
+  body.p-guia .guia-hero .stack>.tag{order:1}
+  body.p-guia .guia-hero .stack>h1{order:2}
+  body.p-guia .guia-hero .stack>.price-line{order:3}
+  body.p-guia .guia-hero .stack>.trust{order:4}
+  body.p-guia .guia-hero .stack>.lead{order:5}
+  body.p-guia .guia-hero .stack>.chips{order:6}
+  body.p-guia .facts-strip b{font-size:1.4rem}
+}
