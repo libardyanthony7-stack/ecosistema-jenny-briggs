@@ -55,7 +55,7 @@ h1{font:400 3.1rem/1.1 var(--script);color:var(--texto);margin-top:12px;letter-s
 .role{margin-top:6px;font-size:.8rem;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:#3A2F2B}
 
 /* Botones */
-.links{padding:26px 34px 0;display:grid;gap:14px}
+.links{padding:28px 34px 0}
 .grp{text-align:center;font-size:.68rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--crema);margin:12px 0 -2px;display:flex;align-items:center;gap:12px}
 .grp::before,.grp::after{content:"";flex:1;height:1px;background:rgba(247,241,236,.45)}
 .grp:first-child{margin-top:0}
@@ -67,6 +67,15 @@ h1{font:400 3.1rem/1.1 var(--script);color:var(--texto);margin-top:12px;letter-s
 .bt .pr{font-family:var(--serif);font-weight:600;color:var(--dorado);letter-spacing:0;text-transform:none}
 .bt.gold{background:linear-gradient(135deg,#E3C08F 0%,#B8925A 55%,#9C7848 100%);color:#1C1614;font-weight:600}
 
+.bio{max-width:340px;margin:12px auto 0;font-size:.92rem;color:#3A2F2B}
+.choose,.ruta{display:grid;gap:14px}
+.ruta{display:none}
+.ruta:target{display:grid;animation:in .35s ease}
+.links:has(.ruta:target) .choose{display:none}
+.bt.big{flex-direction:column;gap:4px;min-height:84px;font-size:1.02rem;font-weight:600;letter-spacing:.12em}
+.bt.big small{font-size:.74rem;font-weight:400;letter-spacing:.04em;text-transform:none;opacity:.8}
+.back{justify-self:center;margin-top:4px;padding:8px 14px;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--crema)}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 /* Pie */
 .foot{text-align:center;padding:34px 20px calc(30px + env(safe-area-inset-bottom));color:var(--crema)}
 .foot .wa{display:inline-grid;place-items:center;width:52px;height:52px}
@@ -79,27 +88,39 @@ h1{font:400 3.1rem/1.1 var(--script);color:var(--texto);margin-top:12px;letter-s
 </style>
 </head>
 <body>
-<div class="card">
+<div class="card" id="inicio">
   <div class="cover" aria-hidden="true"></div>
   <header class="head">
     <div class="avatar"><img src="/assets/img/bio/avatar.jpg" width="360" height="360" alt="Jenny Briggs, cosmiatra"></div>
     <h1>Jenny Briggs</h1>
     <p class="role">Cosmiatra · Postoperatorio</p>
+    <p class="bio">Cuido tu recuperación después de una cirugía estética y formo a profesionales en postoperatorio.</p>
   </header>
 
   <main class="links">
-    <p class="grp" id="pacientes">Pacientes</p>
-    <a class="bt gold" data-href="spa.landing" data-utm data-fallback-wa="drenajes" data-track="Contact" data-track-params='{"content_name":"Bio - Agendar spa"}'>Agendar cita en el spa</a>
-    <a class="bt" href="/spa/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Paquetes y fajas"}'>Paquetes postoperatorios</a>
-    <a class="bt" href="/spa/#fajas" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Fajas"}'>Fajas postquirúrgicas</a>
-    <a class="bt" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Asesoría paciente"}'>Asesoría personalizada</a>
+    <nav class="choose" aria-label="Elige tu ruta">
+      <a class="bt big gold" href="#pacientes" data-track="Bio" data-track-params='{"content_name":"Bio - Soy paciente"}'>Soy paciente<small>Spa, drenajes, paquetes y asesoría</small></a>
+      <a class="bt big" href="#profesionales" data-track="Bio" data-track-params='{"content_name":"Bio - Soy profesional"}'>Soy profesional<small>Clase gratis, guía, curso y mentoría</small></a>
+    </nav>
 
-    <p class="grp" id="profesionales">Profesionales</p>
-    <a class="bt gold" href="/clase-gratis/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Clase gratis"}'>Clase gratis por Zoom</a>
-    <a class="bt" href="/guia/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Guía"}'>Guía de postoperatorio <span class="pr" data-cfg="guia.precio" data-format="price"></span></a>
-    <a class="bt" href="/curso/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Curso"}'>Curso grabado</a>
-    <a class="bt" href="/profesionales/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Servicios pro"}'>Servicios para profesionales</a>
-    <a class="bt" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Mentoría 1 a 1"}'>Mentoría 1 a 1</a>
+    <section class="ruta" id="pacientes" aria-label="Para pacientes">
+      <p class="grp">Pacientes</p>
+      <a class="bt gold" data-href="spa.landing" data-utm data-fallback-wa="drenajes" data-track="Contact" data-track-params='{"content_name":"Bio - Agendar spa"}'>Agendar cita en el spa</a>
+      <a class="bt" href="/spa/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Paquetes"}'>Paquetes postoperatorios</a>
+      <a class="bt" href="/spa/#fajas" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Fajas"}'>Fajas postquirúrgicas</a>
+      <a class="bt" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Asesoría paciente"}'>Asesoría personalizada</a>
+      <a class="back" href="#inicio">← Volver</a>
+    </section>
+
+    <section class="ruta" id="profesionales" aria-label="Para profesionales">
+      <p class="grp">Profesionales</p>
+      <a class="bt gold" href="/clase-gratis/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Clase gratis"}'>Clase gratis por Zoom</a>
+      <a class="bt" href="/guia/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Guía"}'>Guía de postoperatorio <span class="pr" data-cfg="guia.precio" data-format="price"></span></a>
+      <a class="bt" href="/curso/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Curso"}'>Curso grabado</a>
+      <a class="bt" href="/profesionales/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Servicios pro"}'>Servicios para profesionales</a>
+      <a class="bt" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Mentoría 1 a 1"}'>Mentoría 1 a 1</a>
+      <a class="back" href="#inicio">← Volver</a>
+    </section>
   </main>
 
   <footer class="foot">
@@ -118,7 +139,14 @@ document.addEventListener('DOMContentLoaded', function () {
       a.setAttribute('href', u.replace(location.origin, ''));
     });
   }
-  if (/[?&]ruta=pro/.test(location.search)) document.getElementById('profesionales').scrollIntoView();
+  if (!location.hash) {
+    if (/[?&]ruta=pro/.test(location.search)) location.replace('#profesionales');
+    else if (/[?&]ruta=paciente/.test(location.search)) location.replace('#pacientes');
+  }
+  /* Al cambiar de ruta, quedarse arriba (con la foto a la vista) */
+  function top() { window.scrollTo(0, 0); }
+  window.addEventListener('hashchange', top);
+  if (location.hash) setTimeout(top, 0);
 });
 </script>
 </body>
