@@ -339,7 +339,7 @@ body.p-guia .trust{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;font
 body.p-guia .trust li::before{content:"✓ ";color:var(--dorado)}
 @media(max-width:759px){body.p-guia .guia-hero .hero-book{order:-1;max-width:260px}}
 body.p-guia .facts-strip{padding:22px 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
-body.p-guia .facts-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;text-align:center}
+body.p-guia .facts-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;text-align:center}
 body.p-guia .facts-strip b{display:block;font:600 1.7rem/1.1 var(--f-titulo);color:var(--dorado-osc)}
 body.p-guia .facts-strip span{font-size:.82rem;color:var(--texto-2)}
 @media(min-width:760px){body.p-guia .facts-strip .wrap{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}}
@@ -465,7 +465,7 @@ body.p-spa .hero .btn-row{margin-top:22px}
 body.p-spa .hero-foto{aspect-ratio:4/5;box-shadow:var(--sh-lg)}
 @media(max-width:759px){body.p-spa .hero .split{gap:22px}body.p-spa .hero-foto{order:-1;aspect-ratio:5/4}body.p-spa .hero .btn-row .btn{flex:1 1 100%}}
 body.p-spa .hero-foto img{object-position:center 12%}
-body.p-spa .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;border-top:1px solid var(--linea);padding-top:18px}
+body.p-spa .trust{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:26px;border-top:1px solid var(--linea);padding-top:18px}
 body.p-spa .trust div{display:flex;flex-direction:column;line-height:1.25}
 body.p-spa .trust b{font-family:var(--f-titulo);font-size:1.9rem;color:var(--dorado-osc)}
 body.p-spa .trust span{font-size:.8rem;color:var(--texto-2)}
@@ -529,3 +529,17 @@ body.p-spa .cierre h2 span{color:var(--nude)}
 body.p-spa .cierre h2 s{color:#B8ABA4;font-size:.7em}
 body.p-spa .cierre .btn-line{color:#fff;border-color:#fff}
 body.p-spa .next-step .eyebrow{color:var(--nude)}
+
+/* Hero móvil: precio y botón arriba, portada más chica (auditoría 2026-12-07) */
+@media(max-width:759px){
+  body.p-guia .guia-hero{padding:20px 0 40px}
+  body.p-guia .guia-hero .hero-book{max-width:150px}
+  body.p-guia .guia-hero .stack{display:flex;flex-direction:column}
+  body.p-guia .guia-hero .stack>.tag{order:1}
+  body.p-guia .guia-hero .stack>h1{order:2}
+  body.p-guia .guia-hero .stack>.price-line{order:3}
+  body.p-guia .guia-hero .stack>.trust{order:4}
+  body.p-guia .guia-hero .stack>.lead{order:5}
+  body.p-guia .guia-hero .stack>.chips{order:6}
+  body.p-guia .facts-strip b{font-size:1.4rem}
+}

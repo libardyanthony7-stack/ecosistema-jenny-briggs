@@ -26,7 +26,7 @@
     valoracionNormal: money(C.valoracion.precio),
     reserva: money(C.reserva),
     descuento: C.descuentoPrimeraVisita + '%',
-    anios: C.anios, pacientes: C.pacientes, camillas: C.camillas,
+    anios: C.anios, pacientes: C.pacientes,
     whatsapp: esc(C.whatsappVisible)
   };
   $$('[data-spa]').forEach(function (el) { var k = el.getAttribute('data-spa'); if (txt[k] != null) el.innerHTML = txt[k]; });
