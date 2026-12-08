@@ -2,256 +2,156 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jenny Briggs | Cosmiatra especialista en postoperatorio y drenajes linfáticos</title>
-<meta name="description" content="Jenny Briggs, cosmiatra especialista en postoperatorio estético y drenajes linfáticos. Spa, drenajes y asesoría para pacientes; clase gratis, guía, curso y servicios para profesionales.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jenny Briggs | Cosmiatra especialista en postoperatorio</title>
+<meta name="description" content="Jenny Briggs, cosmiatra especialista en postoperatorio estético y drenajes linfáticos. Agenda en el spa, aplica a una asesoría o fórmate como profesional: clase gratis, guía y curso.">
 <link rel="canonical" href="https://ctrajennybriggs.com/">
 <meta property="og:title" content="Jenny Briggs | Cosmiatra especialista en postoperatorio">
-<meta property="og:description" content="Acompañamiento para pacientes y formación para profesionales en postoperatorio estético y drenajes linfáticos.">
+<meta property="og:description" content="Spa y drenajes para pacientes. Clase gratis, guía y curso para profesionales.">
 <meta property="og:site_name" content="Jenny Briggs">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ctrajennybriggs.com/">
 <meta property="og:locale" content="es_EC">
 <meta property="og:image" content="https://ctrajennybriggs.com/assets/img/og-jennybriggs.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F7F1EC">
+<meta name="theme-color" content="#211F1E">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/assets/img/bio/arco.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="/assets/js/config.js"></script>
 <script src="/assets/js/main.js" defer></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Jenny Briggs","jobTitle":"Cosmiatra especialista en postoperatorio estético y drenajes linfáticos","url":"https://ctrajennybriggs.com/","sameAs":["https://www.instagram.com/ctra_jennybriggs/"],"knowsAbout":["Postoperatorio estético","Drenaje linfático manual"]}
+{"@context":"https://schema.org","@type":"Person","name":"Jenny Briggs","jobTitle":"Cosmiatra especialista en postoperatorio estético y drenajes linfáticos","url":"https://ctrajennybriggs.com/","image":"https://ctrajennybriggs.com/assets/img/bio/arco.jpg","sameAs":["https://www.instagram.com/ctra_jennybriggs/"],"knowsAbout":["Postoperatorio estético","Drenaje linfático manual"]}
 </script>
+<style>
+/* Página principal tipo "link en bio" (autónoma: no usa styles.css para cargar rápido) */
+:root{--fondo:#211F1E;--blanco:#F7F1EC;--linea:rgba(247,241,236,.5);--oro:#C9A46B;
+  --serif:'Cormorant Garamond','Playfair Display',Georgia,serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--fondo)}
+body{min-height:100vh;color:var(--blanco);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;padding:14px 14px calc(14px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.is-hidden{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px;border-radius:999px}
+
+/* Marco con remate en arco */
+.frame{position:relative;max-width:430px;min-height:calc(100vh - 28px);margin:0 auto;border:1px solid var(--linea);border-radius:215px 215px 6px 6px;
+  padding:30px 24px 24px;display:flex;flex-direction:column;background:radial-gradient(80% 30% at 50% 10%,rgba(255,255,255,.05),transparent 70%)}
+.st{position:absolute;width:14px;height:14px;fill:var(--blanco)}
+
+.head{text-align:center;position:relative}
+.arch{width:176px;margin:0 auto;padding:6px;border:1px solid var(--linea);border-radius:999px 999px 4px 4px}
+.arch img{width:100%;height:auto;aspect-ratio:420/484;object-fit:cover;object-position:50% 20%;border-radius:999px 999px 2px 2px}
+.head>.st:nth-child(1){right:58px;top:34px;width:20px;height:20px}
+.head>.st:nth-child(2){right:46px;top:20px;width:9px;height:9px}
+.head>.st:nth-child(4){left:40px;top:150px;width:18px;height:18px}
+.head>.st:nth-child(5){left:62px;top:172px;width:8px;height:8px}
+h1{font:400 2.6rem/1.05 var(--serif);letter-spacing:.02em;margin-top:18px}
+.role{margin-top:8px;font-size:.66rem;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--oro)}
+.bio{max-width:290px;margin:12px auto 0;font-size:.82rem;color:#D8D0CA;line-height:1.55}
+
+/* Botones píldora */
+.links{margin-top:24px}
+.choose,.ruta{display:grid;gap:13px}
+.ruta{display:none}
+.ruta:target{display:grid;animation:in .35s ease}
+.links:has(.ruta:target) .choose{display:none}
+.row{position:relative;padding:0 20px}
+.row .st{top:50%;margin-top:-5px;width:10px;height:10px}
+.row.l .st{left:0}.row.r .st{right:0}
+.bt{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:999px;text-align:center;
+  background:var(--blanco);color:#211F1E;font-size:.74rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;line-height:1.3;
+  border:1px solid var(--blanco);transition:background .2s,color .2s,transform .15s;-webkit-tap-highlight-color:transparent}
+.bt:hover{background:#fff}
+.bt:active{transform:scale(.98)}
+.bt.line{background:transparent;color:var(--blanco);border-color:var(--linea)}
+.bt.line:hover{background:rgba(247,241,236,.08)}
+.bt.big{flex-direction:column;gap:2px;min-height:64px;font-size:.84rem;font-weight:600;letter-spacing:.22em}
+.bt.big small{font-size:.7rem;font-weight:400;letter-spacing:.02em;text-transform:none;opacity:.75}
+.bt .pr{font:600 1.02rem/1 var(--serif);letter-spacing:0;color:#8F6E3F}
+.grp{text-align:center;font:italic 400 1.5rem/1 var(--serif);margin-bottom:2px}
+.back{justify-self:center;padding:6px 14px;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:#CFC6BF}
+.back:hover{color:#fff}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Pie */
+.foot{margin-top:auto;padding-top:28px;text-align:center}
+.social{display:flex;justify-content:center;gap:10px}
+.social a{width:36px;height:36px;border-radius:50%;background:var(--blanco);display:grid;place-items:center;transition:transform .2s}
+.social a:hover{transform:translateY(-2px)}
+.social svg{width:18px;height:18px;fill:#211F1E}
+.foot .ig{display:block;margin-top:12px;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:#CFC6BF}
+.foot nav{display:flex;justify-content:center;gap:14px;margin-top:8px;font-size:.64rem;color:#8E8580}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
 </head>
 <body>
+<div class="frame" id="inicio">
+  <header class="head"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><div class="arch"><img src="/assets/img/bio/arco.jpg" width="420" height="484" alt="Jenny Briggs, cosmiatra"></div><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg>
+    <h1>Jenny Briggs</h1>
+    <p class="role">Cosmiatra · Postoperatorio</p>
+    <p class="bio">Cuido tu recuperación después de una cirugía estética y formo a profesionales en postoperatorio.</p>
+  </header>
 
-<header class="topbar">
-  <div class="wrap">
-    <a href="#inicio" class="logo">Jenny Briggs<small>Cosmiatra</small></a>
-    <ul>
-      <li><a href="#pacientes">Pacientes</a></li>
-      <li><a href="#profesionales">Profesionales</a></li>
-      <li><a href="#sobre">Sobre Jenny</a></li>
-      <li><a href="#faq">Preguntas</a></li>
-    </ul>
-    <a class="btn btn-gold" href="#recursos">Recursos gratis</a>
-  </div>
-</header>
-
-<main>
-<!-- HERO -->
-<section class="hero" id="inicio">
-  <div class="wrap split">
-    <div>
-      <span class="eyebrow">Ecuador · <span data-cfg="marca.instagram" data-format="handle"></span></span>
-      <h1>Jenny Briggs</h1>
-      <p class="role" style="margin:10px 0 14px">Cosmiatra especialista en postoperatorio estético y drenajes linfáticos</p>
-      <p class="lead">Acompaño a pacientes en su recuperación después de una cirugía estética y formo a profesionales que quieren dominar el postoperatorio con seguridad y criterio.</p>
-      <div class="proof">
-        <div data-if="marca.aniosExperiencia"><b data-cfg="marca.aniosExperiencia" data-suffix=" años"></b> de trayectoria</div>
-        <div data-if="marca.asistentesCurso"><b data-cfg="marca.asistentesCurso" data-prefix="+"></b> asistentes en su último curso presencial</div>
-      </div>
-      <p class="small muted" style="margin-bottom:10px">¿Cuál es tu caso? Elige tu ruta:</p>
-      <div class="route-grid">
-        <a class="route" href="#pacientes"><b>Soy paciente</b><span>Spa y drenajes, asesoría</span></a>
-        <a class="route light" href="#profesionales"><b>Soy profesional</b><span>Clase gratis, guía, curso y mentoría</span></a>
-      </div>
-    </div>
-    <figure class="media r-43" data-ph="Foto: cabina o spa"><img src="/assets/img/fotos/jenny-cabina-1.jpg" alt="Jenny Briggs realizando un drenaje linfático en cabina" loading="lazy" style="object-position:center 35%"></figure>
-  </div>
-</section>
-
-<!-- PACIENTES -->
-<section id="pacientes" class="alt">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Para pacientes</span>
-      <h2>Tu recuperación, en buenas manos</h2>
-      <p>Dos pasos, de menor a mayor acompañamiento. Empieza por tus drenajes y, si quieres planificar todo tu proceso, aplica a la asesoría.</p>
-    </div>
-    <div class="g2">
-      <article class="card reveal" id="spa">
-        <figure class="media r-1610" data-ph="Foto: spa"><img data-media="/images/jenny-drenaje-postoperatorio.jpg" alt="Tratamiento postoperatorio con ultrasonido en el spa" loading="lazy" style="object-position:center 30%"></figure>
-        <span class="tag">1 · Presencial</span>
-        <h3>Spa y drenajes linfáticos</h3>
-        <p class="grow">Drenajes linfáticos, paquetes postoperatorios desde <span data-cfg="spa.paquetes.basic.precio" data-format="price"></span>, fajas postquirúrgicas y tratamientos faciales y corporales.</p>
-        <p class="small" data-if="marca.direccionSpa"><b>Dirección:</b> <span data-cfg="marca.direccionSpa"></span></p>
-        <a class="btn btn-block btn-gold" data-href="spa.landing" data-utm data-fallback-wa="drenajes" data-track="Contact" data-track-params='{"content_name":"Spa - landing de citas"}'>Agendar cita en el spa</a>
-        <a class="btn btn-block btn-line" href="/spa/">Ver paquetes y fajas</a>
-      </article>
-      <article class="card featured reveal">
-        <figure class="media r-1610" data-ph="Foto: asesoría"><img src="/assets/img/fotos/jenny-retrato.jpg" alt="Jenny Briggs, cosmiatra" loading="lazy" style="object-position:center 20%"></figure>
-        <span class="tag">2 · Cupos limitados</span>
-        <h3>Asesoría personalizada</h3>
-        <p class="grow">Acompañamiento uno a uno para planificar tu postoperatorio, desde antes de la cirugía. Completas una breve aplicación para evaluar tu caso.</p>
-        <a class="btn btn-block btn-gold" href="/asesoria/">Aplicar a la asesoría</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- PROFESIONALES -->
-<section id="profesionales">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Para profesionales</span>
-      <h2>Especialízate en postoperatorio</h2>
-      <p>Una escalera para cosmiatras, cosmetólogas y fisioterapeutas: empieza gratis y avanza al ritmo de tu práctica.</p>
-    </div>
-    <div class="g2">
-      <article class="card featured reveal" style="grid-column:1/-1">
-        <span class="tag">1 · Gratis · En vivo por Zoom</span>
-        <h3>Capacitación gratuita de postoperatorio</h3>
-        <p class="small" data-if="clase.fecha"><b>Próxima clase:</b> <span data-cfg="clase.fecha" data-format="datetime"></span></p>
-        <p>Una clase en vivo para conocer los fundamentos de un buen postoperatorio. Es la puerta de entrada al curso. Cupos limitados.</p>
-        <div class="btn-row"><a class="btn btn-gold" href="/clase-gratis/">Reservar mi cupo gratis</a></div>
-      </article>
-      <article class="card reveal" id="guia">
-        <figure class="media r-1610 contain"><img src="/assets/img/portada-guia.jpg" alt="Portada del ebook Guía para un buen postoperatorio" loading="lazy"></figure>
-        <span class="tag">2 · Ebook para cosmiatras</span>
-        <h3 data-cfg="guia.nombre"></h3>
-        <p class="grow">El método de Jenny para atender pacientes operadas: qué revisar, qué decidir y qué registrar en cada visita, con fichas imprimibles.</p>
-        <div class="price-tag"><span data-cfg="guia.precio" data-format="price"></span> <small>pago único</small></div>
-        <a class="btn btn-block" href="/guia/">Ver la guía</a>
-      </article>
-      <article class="card reveal">
-        <figure class="media r-1610" data-ph="Foto: curso"><img src="/assets/img/fotos/jenny-clase-hero.jpg" alt="Jenny Briggs, profesora del curso de postoperatorio" loading="lazy" style="object-position:center 15%"></figure>
-        <span class="tag">3 · Curso grabado</span>
-        <h3>Curso de postoperatorio</h3>
-        <p class="grow"><span data-cfg="curso.clases"></span> clases grabadas para aprender a tu ritmo: valoración, drenaje, manejo de fibrosis y seguimiento del paciente.</p>
-        <a class="btn btn-block" href="/curso/">Ver el curso</a>
-      </article>
-      <article class="card reveal">
-        <figure class="media r-1610" data-ph="Foto: protocolos"><img src="/assets/img/fotos/jenny-cabina-2.jpg" alt="Jenny Briggs atendiendo a una paciente postoperatoria" loading="lazy" style="object-position:center 30%"></figure>
-        <span class="tag">4 · Para tu cabina</span>
-        <h3>Servicios para profesionales</h3>
-        <p class="grow">Kit de protocolos, fichas editables, mentoría grupal y certificación presencial para atender con respaldo y crecer tu agenda.</p>
-        <a class="btn btn-block btn-line" href="/profesionales/">Ver servicios</a>
-      </article>
-      <article class="card reveal">
-        <figure class="media r-1610" data-ph="Foto: mentoría"><img src="/assets/img/fotos/jenny-hero.jpg" alt="Jenny Briggs, mentora de profesionales" loading="lazy" style="object-position:70% 30%"></figure>
-        <span class="tag">5 · Cupos muy limitados</span>
-        <h3>Mentoría 1 a 1</h3>
-        <p class="grow">Acompañamiento directo con Jenny para llevar tu práctica de postoperatorio al siguiente nivel, con objetivos y seguimiento personalizado.</p>
-        <a class="btn btn-block btn-line" href="/asesoria/">Aplicar a la mentoría</a>
-      </article>
-      <article class="card reveal">
-        <span class="tag">Dentro de la academia</span>
-        <h3>Bootcamps</h3>
-        <p class="grow">Entrenamientos intensivos para quienes ya están dentro de la academia. Detalles: <span data-cfg="pro.bootcamp.fecha" data-pending="Pendiente: fechas y detalles"></span></p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- SOBRE JENNY (sin foto) -->
-<section id="sobre" class="alt">
-  <div class="wrap-narrow">
-    <span class="eyebrow">Sobre Jenny</span>
-    <h2><span data-if="marca.aniosExperiencia">Más de <span data-cfg="marca.aniosExperiencia"></span> años cuidando</span><span data-unless="marca.aniosExperiencia">Cuidando</span> cada recuperación</h2>
-    <p>Soy Jenny Briggs, cosmiatra. Me dedico al postoperatorio estético y a los drenajes linfáticos, acompañando a pacientes en una de las etapas más delicadas de su proceso.</p>
-    <p>Hoy también comparto lo que he aprendido con otras profesionales, porque un buen postoperatorio cambia por completo el resultado de una cirugía.</p>
-    <div class="btn-row" style="margin-top:20px"><a class="btn btn-line" href="https://instagram.com/ctra_jennybriggs" target="_blank" rel="noopener">Sígueme en Instagram</a></div>
-  </div>
-</section>
-
-<!-- TESTIMONIOS: oculto hasta que existan testimonios reales (marca.testimoniosListos) -->
-<section id="testimonios" data-if="marca.testimoniosListos">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Testimonios</span>
-      <h2>Lo que dicen de Jenny</h2>
-    </div>
-    <div class="g3">
-      <figure class="quote reveal"><p><span class="pending">[Testimonio real pendiente]</span></p><figcaption class="who">[Nombre y rol, con autorización]</figcaption></figure>
-      <figure class="quote reveal"><p><span class="pending">[Testimonio real pendiente]</span></p><figcaption class="who">[Nombre y rol, con autorización]</figcaption></figure>
-      <figure class="quote reveal"><p><span class="pending">[Testimonio real pendiente]</span></p><figcaption class="who">[Nombre y rol, con autorización]</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq" class="alt">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Preguntas frecuentes</span>
-      <h2>Resolvemos tus dudas</h2>
-    </div>
-    <div class="faq">
-      <details><summary>¿Cuándo debo empezar los drenajes después de mi cirugía?</summary><p>Depende del tipo de cirugía y de la indicación de tu cirujano. Escríbenos por WhatsApp y te orientamos para planificar tus sesiones de forma segura.</p></details>
-      <details><summary>¿Cuántas sesiones de drenaje necesito?</summary><p>Cada caso es distinto. En la primera sesión se evalúa tu evolución y se define un plan a tu medida.</p></details>
-      <details><summary>¿Cómo recibo la guía para cosmiatras?</summary><p>Es un PDF: después del pago te llega a tu correo desde Hotmart y puedes leerla desde tu celular o imprimir las fichas.</p></details>
-      <details><summary>¿El curso es para principiantes?</summary><p>Está pensado para profesionales del área estética y de la salud. Si tienes dudas sobre tu perfil, empieza por la capacitación gratuita.</p></details>
-      <details><summary>¿Puedo aprovechar los productos desde otra ciudad?</summary><p>Sí. La guía, el curso grabado y las capacitaciones en vivo por Zoom puedes aprovecharlos desde donde estés. El spa es presencial.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- RECURSOS GRATIS -->
-<section id="recursos">
-  <div class="wrap">
-    <div class="lead-box">
-      <span class="eyebrow">Recursos gratis</span>
-      <h2>Recibe material gratuito de Jenny</h2>
-      <p>Déjanos tu nombre y WhatsApp y te enviaremos recursos sobre postoperatorio y avisos de las próximas clases.</p>
-      <form class="form" data-lead="recursos-home" data-success="#ok-recursos" data-track-params='{"content_name":"Recursos gratis - Home"}'>
-        <div class="sr-only" aria-hidden="true"><label>No llenar <input name="_hp" tabindex="-1" autocomplete="off"></label></div>
-        <label for="r-nombre">Nombre</label>
-        <input id="r-nombre" name="nombre" autocomplete="given-name" required>
-        <label for="r-wa">WhatsApp</label>
-        <div class="phone"><span>+593</span><input id="r-wa" name="whatsapp" type="tel" inputmode="numeric" data-cc="593" placeholder="99 123 4567" autocomplete="tel-national" required></div>
-        <label for="r-ruta">Soy</label>
-        <select id="r-ruta" name="ruta" required>
-          <option value="">Elige una opción</option>
-          <option>Paciente</option>
-          <option>Profesional</option>
-        </select>
-        <label class="check-line"><input type="checkbox" name="acepta" required data-msg="Acepta la política de privacidad para continuar."> <span>Acepto la <a href="/privacidad/">política de privacidad</a>.</span></label>
-        <button class="btn btn-gold btn-block" type="submit">Quiero mis recursos gratis</button>
-        <p class="form-err" role="alert"></p>
-        <p class="form-note">Tus datos están seguros. No enviamos spam.</p>
-      </form>
-      <div id="ok-recursos" class="success is-hidden">
-        <div class="ok">✓</div>
-        <h3>¡Gracias, <span data-lead-name></span>!</h3>
-        <p>Pronto recibirás tus recursos por WhatsApp.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SIGUIENTE ESCALÓN -->
-<section class="tone">
-  <div class="wrap">
-    <div class="next-step">
-      <span class="eyebrow">Tu siguiente paso</span>
-      <h2>¿Por dónde empiezo?</h2>
-      <p>Si eres paciente, agenda tu cita en el spa. Si eres profesional, reserva tu cupo en la capacitación gratuita o empieza con la guía.</p>
-      <div class="btn-row">
-        <a class="btn btn-gold" data-href="spa.landing" data-utm data-fallback-wa="drenajes" data-track="Contact" data-track-params='{"content_name":"Spa - landing de citas"}'>Soy paciente: agendar en el spa</a>
-        <a class="btn btn-gold" href="/clase-gratis/">Soy profesional: clase gratis</a>
-        <a class="btn btn-line" href="/guia/">Ver la guía para cosmiatras</a>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <a class="logo" href="#inicio">Jenny Briggs<small>Cosmiatra</small></a>
-    <nav aria-label="Pie de página">
-      <a href="/spa/">Spa y drenajes</a><a href="/guia/">Guía</a><a href="/clase-gratis/">Clase gratis</a><a href="/curso/">Curso</a>
-      <a href="/asesoria/">Asesorías</a><a href="/profesionales/">Profesionales</a><a href="/privacidad/">Privacidad</a>
+  <main class="links">
+    <nav class="choose" aria-label="Elige tu ruta">
+      <div class="row l"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt big" href="#pacientes" data-track="Bio" data-track-params='{"content_name":"Bio - Soy paciente"}'>Soy paciente<small>Spa, drenajes, paquetes y asesoría</small></a></div>
+      <div class="row r"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt big line" href="#profesionales" data-track="Bio" data-track-params='{"content_name":"Bio - Soy profesional"}'>Soy profesional<small>Clase gratis, guía, curso y mentoría</small></a></div>
     </nav>
-    <p>© <span data-year></span> Jenny Briggs. Todos los derechos reservados.</p>
-  </div>
-</footer>
 
-<a class="wa-float" data-wa="general" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
+    <section class="ruta" id="pacientes" aria-label="Para pacientes">
+      <p class="grp">Pacientes</p>
+      <div class="row l"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" data-href="spa.landing" data-utm data-fallback-wa="drenajes" data-track="Contact" data-track-params='{"content_name":"Bio - Agendar spa"}'>Agendar cita en el spa</a></div>
+      <div class="row r"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" href="/spa/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Paquetes"}'>Paquetes postoperatorios</a></div>
+      <div class="row l"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" href="/spa/#fajas" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Fajas"}'>Fajas postquirúrgicas</a></div>
+      <div class="row r"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Asesoría paciente"}'>Asesoría personalizada</a></div>
+      <a class="back" href="#inicio">← Volver</a>
+    </section>
 
+    <section class="ruta" id="profesionales" aria-label="Para profesionales">
+      <p class="grp">Profesionales</p>
+      <div class="row l"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" href="/clase-gratis/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Clase gratis"}'>Clase gratis por Zoom</a></div>
+      <div class="row r"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" href="/guia/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Guía"}'>Guía de postoperatorio <span class="pr" data-cfg="guia.precio" data-format="price"></span></a></div>
+      <div class="row l"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" href="/curso/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Curso"}'>Curso grabado</a></div>
+      <div class="row r"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" href="/profesionales/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Servicios pro"}'>Servicios para profesionales</a></div>
+      <div class="row l"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></svg><a class="bt" href="/asesoria/#profesional" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Mentoría 1 a 1"}'>Mentoría 1 a 1</a></div>
+      <a class="back" href="#inicio">← Volver</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="social">
+      <a href="https://www.instagram.com/ctra_jennybriggs/" target="_blank" rel="noopener" aria-label="Instagram de Jenny Briggs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.1 1.4C1.3 2.6.9 3.3.6 4.1.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.2.6 2.9.3.8.7 1.5 1.4 2.1.7.7 1.3 1.1 2.1 1.4.8.3 1.6.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.3 2.9-.6.8-.3 1.5-.7 2.1-1.4.7-.7 1.1-1.3 1.4-2.1.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.2-.6-2.9-.3-.8-.7-1.5-1.4-2.1C21.4 1.3 20.7.9 19.9.6 19.1.3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+      <a data-wa="general" aria-label="Escribir a Jenny por WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
+      <a data-mailto="marca.email" aria-label="Escribir un correo a Jenny"><span class="sr-only">Correo</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3V6zm2 2v.4l7 4.4 7-4.4V8H5zm14 2.8-7 4.4-7-4.4V16h14v-5.2z"/></svg></a>
+    </div>
+    <a class="ig" href="https://www.instagram.com/ctra_jennybriggs/" target="_blank" rel="noopener">@ctra_jennybriggs</a>
+    <nav aria-label="Más enlaces"><a href="/privacidad/">Privacidad</a><span>© <span data-year></span> Jenny Briggs</span></nav>
+  </footer>
+</div>
+
+<script>
+/* Pasa las UTM de Instagram/anuncios a las páginas internas  */
+document.addEventListener('DOMContentLoaded', function () {
+  if (window.JB && JB.withUtm) {
+    document.querySelectorAll('a[data-in]').forEach(function (a) {
+      var u = JB.withUtm(a.getAttribute('href'));
+      a.setAttribute('href', u.replace(location.origin, ''));
+    });
+  }
+  if (!location.hash) {
+    if (/[?&]ruta=pro/.test(location.search)) location.replace('#profesionales');
+    else if (/[?&]ruta=paciente/.test(location.search)) location.replace('#pacientes');
+  }
+  /* Al cambiar de ruta, quedarse arriba (con la foto a la vista) */
+  function top() { window.scrollTo(0, 0); }
+  window.addEventListener('hashchange', top);
+  if (location.hash) setTimeout(top, 0);
+});
+</script>
 </body>
 </html>
