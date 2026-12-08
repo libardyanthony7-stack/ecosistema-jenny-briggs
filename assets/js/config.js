@@ -23,7 +23,7 @@ window.JB_CONFIG = {
     instagram: 'ctra_jennybriggs',          // sin @
     tiktok: '',                             // [Pendiente] usuario sin @
     email: 'spajennybriggs@gmail.com',      // correo de contacto (privacidad)
-    aniosExperiencia: null,                 // [Pendiente] número real, ej. 7. Vacío = no se muestra la cifra
+    aniosExperiencia: 7,                    // confirmado por el dueño (2026-12-08). Vacío = no se muestra la cifra
     asistentesCurso: null,                  // [Pendiente] número real de asistentes del último curso presencial. Vacío = no se muestra
     testimoniosListos: null,                // [Pendiente] true cuando haya testimonios reales cargados en la home
     direccionSpa: ''                        // [Pendiente] solo se muestra en el bloque del spa, si lo autorizas
@@ -73,7 +73,7 @@ window.JB_CONFIG = {
     valoracion: { precio: 30, promo: 15 },   // promo: null = se quita la promoción y se muestra $30
     reserva: 10,                             // separación descontable del total
     descuentoPrimeraVisita: 15,              // % en faciales y regenerativos
-    anios: 6, pacientes: '+500', camillas: 3,
+    anios: 7, pacientes: '+500', camillas: 3,
     horario: [
       ['Lunes a viernes', '7:30 – 17:00'],
       ['Sábados', '8:00 – 14:00'],
