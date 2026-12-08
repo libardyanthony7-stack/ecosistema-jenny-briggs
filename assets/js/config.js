@@ -73,7 +73,7 @@ window.JB_CONFIG = {
     valoracion: { precio: 30, promo: 15 },   // promo: null = se quita la promoción y se muestra $30
     reserva: 10,                             // separación descontable del total
     descuentoPrimeraVisita: 15,              // % en faciales y regenerativos
-    anios: 7, pacientes: '+500', camillas: 3,
+    anios: 7, pacientes: '+500',
     horario: [
       ['Lunes a viernes', '7:30 – 17:00'],
       ['Sábados', '8:00 – 14:00'],
