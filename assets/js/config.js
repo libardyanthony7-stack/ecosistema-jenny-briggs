@@ -59,22 +59,45 @@ window.JB_CONFIG = {
     respaldoLocal: true                     // guarda copia en el navegador si el webhook falla
   },
 
-  /* --- Spa y drenajes (página /spa/) --------------------------------- */
+  /* --- Spa y drenajes (página /spa/) ---------------------------------
+     Datos copiados de la landing de citas (citas.ctrajennybriggs.com).
+     Si cambian allá, cámbialos aquí también.                           */
   spa: {
-    landing: 'https://citas.ctrajennybriggs.com/',   // landing para agendar en el spa (botones del spa para pacientes)
-    // Fotos y videos de la web anterior. Si subes los archivos a assets/img/spa/,
-    // cambia esto por '' y ajusta las rutas en spa/index.html.
+    landing: 'https://citas.ctrajennybriggs.com/',   // landing para agendar en el spa (botones "Agendar")
+    pago: 'https://citas.ctrajennybriggs.com/#pago', // datos de transferencia en la landing de citas
+    whatsapp: '593983985696',                // WhatsApp del spa (distinto al de Jenny)
+    whatsappVisible: '+593 98 398 5696',
+    mapa: 'https://maps.google.com/?q=-2.119222,-79.905139',
+    // Medios de la web anterior (solo los usa /profesionales/ si queda algún data-media)
     medios: 'https://jennybriggs.netlify.app',
-    paquetes: {
-      basic:   { nombre: 'Recovery Basic', precio: 200 },
-      gold:    { nombre: 'Recovery Gold',  precio: 400 },
-      premium: { nombre: 'Gold Premium',   precio: 600 }
-    },
-    fajas: {
-      sinMangas: { nombre: 'Faja sin mangas', precio: 120 },
-      conMangas: { nombre: 'Faja con mangas', precio: 140 },
-      tallas: 'XS · S · M · L · XL · XXL'
-    }
+    valoracion: { precio: 30, promo: 15 },   // promo: null = se quita la promoción y se muestra $30
+    reserva: 10,                             // separación descontable del total
+    descuentoPrimeraVisita: 15,              // % en faciales y regenerativos
+    anios: 6, pacientes: '+500', camillas: 3,
+    horario: [
+      ['Lunes a viernes', '7:30 – 17:00'],
+      ['Sábados', '8:00 – 14:00'],
+      ['Domingos', 'Cerrado']
+    ],
+    paquetes: [
+      { nivel: 'Básico', nombre: 'Recovery Basic', precio: 250, items: ['10 sesiones de drenaje linfático manual postoperatorio','5 sesiones de ultrasonido terapéutico','Tratamiento de desinflamación','Sesiones de presoterapia','Colocación de faja','Masajes y ejercicios fisioterapéuticos','Mascarilla hidratante facial','Plan de alimentación','Seguimiento personalizado','Puedes ducharte durante la atención'] },
+      { nivel: 'Completo', nombre: 'Recovery Gold', precio: 500, destacado: true, items: ['20 sesiones de drenaje linfático manual postoperatorio','10 sesiones de ultrasonido terapéutico','Terapia de fisioterapia y estiramiento','Manejo preventivo de fibrosis','Sesiones de presoterapia','Colocación de faja','Mascarilla hidratante facial','Atención prioritaria y seguimiento de dieta postoperatoria','Puedes ducharte durante la atención'] },
+      { nivel: 'Máximo', nombre: 'Recovery Premium', precio: 700, items: ['30 sesiones de drenaje linfático manual postoperatorio','20 sesiones de ultrasonido terapéutico','Terapia de fisioterapia y estiramiento','Manejo preventivo de fibrosis','Sesiones de presoterapia','Colocación de faja','Mascarilla hidratante facial','Atención prioritaria y seguimiento de dieta postoperatoria','Puedes ducharte durante la atención'] }
+    ],
+    // cat: facial | regen | masaje (faciales y regenerativos llevan el % de primera visita)
+    servicios: [
+      { cat: 'facial', img: 'servicio-1',  nombre: 'Facial clásico profundo', precio: 45, txt: 'Limpieza profunda con extracción de impurezas. Ideal para poros obstruidos y piel opaca.' },
+      { cat: 'facial', img: 'servicio-2',  nombre: 'Facial hidratante', precio: 60, txt: 'Devuelve el agua y la luminosidad a la piel seca, deshidratada o cansada.' },
+      { cat: 'facial', img: 'servicio-3',  nombre: 'Facial anti edad o lifting', precio: 40, txt: 'Masaje tensor y activos que ayudan a suavizar líneas de expresión y a dar firmeza.' },
+      { cat: 'facial', img: 'servicio-4',  nombre: 'Facial purificante', precio: 50, txt: 'Para piel grasa o con tendencia al acné: limpia, controla el brillo y calma.' },
+      { cat: 'facial', img: 'servicio-5',  nombre: 'Microdermoabrasión / dermaplaning + hidratación', precio: 25, txt: 'Exfoliación que retira células muertas y vello fino. Piel suave y lista para el maquillaje.' },
+      { cat: 'regen',  img: 'servicio-6',  nombre: 'PDRN de salmón + aparatología', precio: 120, txt: 'Tratamiento regenerativo que estimula la reparación de la piel, combinado con aparatología.' },
+      { cat: 'regen',  img: 'servicio-7',  nombre: 'Exosomas', precio: 90, txt: 'Bioestimulación avanzada para una piel más uniforme, luminosa y renovada.' },
+      { cat: 'regen',  img: 'servicio-8',  nombre: 'PDRN + exosomas · 2 sesiones', precio: 170, txt: 'El combo regenerativo completo en 2 sesiones, para potenciar y mantener resultados.' },
+      { cat: 'masaje', img: 'servicio-9',  nombre: 'Masaje descontracturante + quiropraxia', precio: 75, txt: 'Libera nudos y tensión de espalda y cuello. Ideal si pasas muchas horas sentada.' },
+      { cat: 'masaje', img: 'servicio-10', nombre: 'Masaje relajante + mascarilla hidratante', precio: 45, txt: 'Relaja el cuerpo mientras una mascarilla hidrata tu rostro. Dos en uno.' },
+      { cat: 'masaje', img: 'servicio-11', nombre: 'Masaje básico + aromaterapia', precio: 45, txt: 'Masaje suave con aceites esenciales para bajar el estrés y descansar de verdad.' }
+    ]
   },
 
   /* --- 1. Ebook: Guía para un buen postoperatorio --------------------- */

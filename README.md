@@ -20,7 +20,7 @@ Sitio estático (HTML + CSS + JS, sin build) para ctrajennybriggs.com.
 | `/asesoria/` | Asesorías personalizadas |
 | `/profesionales/` | Servicios para profesionales |
 | `/privacidad/` | Política de privacidad |
-| `/spa/` | Spa, paquetes postoperatorios, fajas y tratamientos |
+| `/spa/` | Spa: paquetes postoperatorios, servicios con precios, reserva y horario (datos en `config.spa`, copiados de citas.ctrajennybriggs.com; render en `assets/js/spa.js`) |
 
 ## Cómo usar los atributos (sin tocar JS)
 - `data-cfg="guia.precio" data-format="price"`: escribe un dato de config.
@@ -50,4 +50,4 @@ Para probar, agrega `?debug=1` a cualquier URL: aparece un panel con los eventos
 - La web se sirve con **GitHub Pages** desde la rama `main` (archivo `CNAME` = ctrajennybriggs.com). Cada push publica en ~1 minuto.
 - El DNS sigue en Netlify DNS: A @ → 185.199.108.153 / .109 / .110 / .111 y CNAME www → libardyanthony7-stack.github.io.
 - `netlify.toml` ya no se usa (GitHub Pages no lee cabeceras ni redirecciones); se deja por si se vuelve a Netlify.
-- La web anterior (jennybriggs.netlify.app) sirve las fotos/videos de `spa.medios`.
+- Las fotos y videos de /spa/ ya están en el repo (`assets/img/spa/`, `assets/video/spa/`). Ninguna página usa ya `spa.medios` (jennybriggs.netlify.app).
