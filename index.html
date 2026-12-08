@@ -14,12 +14,12 @@
 <meta property="og:locale" content="es_EC">
 <meta property="og:image" content="https://ctrajennybriggs.com/assets/img/og-jennybriggs.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1C1614">
+<meta name="theme-color" content="#F1E6DC">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="/assets/img/bio/avatar.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
 <script src="/assets/js/config.js"></script>
 <script src="/assets/js/main.js" defer></script>
 <script type="application/ld+json">
@@ -27,219 +27,96 @@
 </script>
 <style>
 /* Página principal tipo "link en bio" (autónoma: no usa styles.css para cargar rápido) */
-:root{
-  --n1:#2B2321;--n2:#1C1614;--n3:#241D1A;--crema:#F7F1EC;--nude:#C9A08E;--rosa:#EED9CE;
-  --dorado:#B8925A;--oro:linear-gradient(135deg,#E3C08F 0%,#B8925A 45%,#8F6E3F 100%);
-  --txt2:#CBBDB6;--linea:rgba(201,160,142,.22);--wa:#25D366;
-  --serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
-}
+:root{--crema:#F7F1EC;--nude:#C9A08E;--dorado:#B8925A;--texto:#2B2321;--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --serif:'Playfair Display',Georgia,serif;--script:'Great Vibes','Playfair Display',cursive;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{background:var(--n2);color:var(--crema);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;min-height:100vh}
+html{background:#9E7A68}
+body{min-height:100vh;color:var(--texto);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;
+  background:var(--noise),radial-gradient(120% 60% at 50% 0%,#D6B3A2 0%,rgba(214,179,162,0) 60%),linear-gradient(180deg,#CDA694 0%,#BD9481 55%,#9E7A68 100%);background-attachment:scroll}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .is-hidden{display:none!important}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-:focus-visible{outline:3px solid var(--nude);outline-offset:3px;border-radius:8px}
-.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+:focus-visible{outline:3px solid var(--crema);outline-offset:3px;border-radius:14px}
+.card{max-width:480px;margin:0 auto;position:relative}
 
-/* Cabecera */
-.hero{position:relative;overflow:hidden;text-align:center;padding:44px 0 26px;
-  background:radial-gradient(90% 70% at 50% 0%,#4A3A33 0%,var(--n1) 48%,var(--n2) 100%)}
-.arcs{position:absolute;inset:0;pointer-events:none;-webkit-mask-image:linear-gradient(#000 25%,transparent 62%);mask-image:linear-gradient(#000 25%,transparent 62%)}
-.arcs i{position:absolute;top:-30px;width:130px;height:340px;border-radius:999px 999px 0 0;border:10px solid transparent;border-bottom:0;
-  background:var(--oro) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.5}
-.arcs i:nth-child(1){left:-56px;transform:rotate(-12deg)}
-.arcs i:nth-child(2){right:-56px;transform:rotate(12deg);opacity:.32}
-.hero .wrap{position:relative;z-index:1}
-.avatar{width:116px;height:116px;margin:0 auto 16px;border-radius:50%;padding:3px;background:var(--oro);box-shadow:0 14px 40px rgba(0,0,0,.45)}
-.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--n1)}
-h1{font:600 2.1rem/1.1 var(--serif);letter-spacing:.01em}
-.role{display:inline-block;margin:10px 0 0;font-size:.72rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--n2);background:var(--oro);padding:4px 10px 4px 13px}
-.bio{color:var(--txt2);font-size:.95rem;margin:14px auto 0;max-width:380px}
-.bio em{font-family:var(--serif);font-style:italic;color:var(--rosa);font-size:1.05em}
-.social{display:flex;justify-content:center;gap:12px;margin-top:18px}
-.social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--linea);background:rgba(255,255,255,.04);transition:background .2s,border-color .2s}
-.social a:hover{background:rgba(184,146,90,.16);border-color:var(--dorado)}
-.social svg{width:20px;height:20px;fill:var(--crema)}
+/* Portada clara con luz cálida y textura */
+.cover{height:190px;border-radius:0 0 22px 22px;position:relative;overflow:hidden;
+  background:var(--noise),radial-gradient(60% 90% at 18% 10%,rgba(201,160,142,.38),transparent 70%),radial-gradient(70% 80% at 90% 0%,rgba(184,146,90,.22),transparent 70%),linear-gradient(160deg,#FBF6F1 0%,#F1E6DC 60%,#E9D9CC 100%);
+  box-shadow:0 10px 30px rgba(60,40,30,.18)}
+.cover::before,.cover::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(184,146,90,.45)}
+.cover::before{width:340px;height:340px;left:-150px;top:-190px}
+.cover::after{width:260px;height:260px;right:-120px;top:-120px;border-color:rgba(184,146,90,.3)}
 
-/* Selector de ruta */
-.switch{position:sticky;top:0;z-index:5;background:rgba(28,22,20,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:10px 0;border-bottom:1px solid var(--linea)}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--linea)}
-.seg a{text-align:center;padding:10px 8px;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--txt2);transition:background .25s,color .25s}
-.seg a[aria-current="true"]{background:var(--oro);color:var(--n2);box-shadow:0 6px 18px rgba(184,146,90,.3)}
-
-/* Secciones */
-section.ruta{padding:28px 0 8px}
-.kicker{font-size:.7rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--nude)}
-h2{font:600 1.5rem/1.2 var(--serif);margin:6px 0 4px}
-h2 em{font-weight:500;font-style:italic;color:var(--rosa)}
-.sub{color:var(--txt2);font-size:.9rem;margin-bottom:16px}
-.links{display:grid;gap:12px}
+.head{text-align:center;margin-top:-78px;position:relative;z-index:1;padding:0 20px}
+.avatar{width:150px;height:150px;margin:0 auto;border-radius:50%;padding:7px;background:#EADBD0;box-shadow:0 12px 30px rgba(60,40,30,.28)}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+h1{font:400 3.1rem/1.1 var(--script);color:var(--texto);margin-top:12px;letter-spacing:.01em}
+.role{margin-top:6px;font-size:.8rem;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:#3A2F2B}
 
 /* Botones */
-.lk{position:relative;display:flex;align-items:center;gap:14px;min-height:76px;padding:12px 14px;border-radius:18px;
-  background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.025));border:1px solid var(--linea);
-  transition:transform .15s,border-color .2s,background .2s;-webkit-tap-highlight-color:transparent}
-.lk:hover{border-color:rgba(184,146,90,.6);background:rgba(184,146,90,.1)}
-.lk:active{transform:scale(.985)}
-.lk .th{flex:0 0 54px;width:54px;height:54px;border-radius:14px;overflow:hidden;background:var(--n1);display:grid;place-items:center;border:1px solid var(--linea)}
-.lk .th img{width:100%;height:100%;object-fit:cover}
-.lk .th svg{width:24px;height:24px;fill:none;stroke:var(--dorado);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.lk .tx{flex:1;min-width:0}
-.lk b{display:block;font-size:1rem;font-weight:600;line-height:1.25}
-.lk small{display:block;font-size:.82rem;color:var(--txt2);margin-top:3px;line-height:1.35}
-.lk .go{flex:0 0 20px;width:20px;height:20px;fill:none;stroke:var(--nude);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
-.lk:hover .go{transform:translateX(3px)}
-.badge{position:absolute;top:-9px;right:14px;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--oro);color:var(--n2)}
-.price{font-family:var(--serif);font-weight:600;color:var(--rosa);font-size:.95rem;white-space:nowrap}
+.links{padding:26px 34px 0;display:grid;gap:14px}
+.grp{text-align:center;font-size:.68rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--crema);margin:12px 0 -2px;display:flex;align-items:center;gap:12px}
+.grp::before,.grp::after{content:"";flex:1;height:1px;background:rgba(247,241,236,.45)}
+.grp:first-child{margin-top:0}
+.bt{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:12px 18px;border-radius:14px;text-align:center;
+  background:var(--crema);color:var(--texto);font-size:.92rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;line-height:1.25;
+  box-shadow:0 6px 18px rgba(60,40,30,.14);transition:transform .15s,box-shadow .2s,background .2s;-webkit-tap-highlight-color:transparent}
+.bt:hover{background:#fff;box-shadow:0 10px 24px rgba(60,40,30,.2)}
+.bt:active{transform:scale(.98)}
+.bt .pr{font-family:var(--serif);font-weight:600;color:var(--dorado);letter-spacing:0;text-transform:none}
+.bt.gold{background:linear-gradient(135deg,#E3C08F 0%,#B8925A 55%,#9C7848 100%);color:#1C1614;font-weight:600}
 
-/* Botón principal de cada ruta */
-.lk.main{background:var(--oro);border-color:transparent;color:var(--n2);box-shadow:0 12px 32px rgba(184,146,90,.28)}
-.lk.main small{color:#3A2F2B}
-.lk.main .th{border-color:rgba(28,22,20,.25);background:var(--n2)}
-.lk.main .go{stroke:var(--n2)}
-.lk.main .badge{background:var(--n2);color:#E3C08F}
-.lk.main:hover{filter:brightness(1.06)}
-.lk.wa .th{background:rgba(37,211,102,.12);border-color:rgba(37,211,102,.35)}
-.lk.wa .th svg{fill:var(--wa);stroke:none}
-
-.sep{height:1px;background:linear-gradient(90deg,transparent,var(--linea),transparent);margin:22px 0 0}
-footer{text-align:center;padding:30px 0 calc(36px + env(safe-area-inset-bottom));color:#9C8C85;font-size:.78rem}
-footer .logo{font:600 1.15rem var(--serif);color:var(--crema);display:block;margin-bottom:6px}
-footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;margin:10px 0}
-footer nav a{color:var(--txt2)}
-footer nav a:hover{color:var(--rosa)}
-
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-@media (min-width:700px){.hero{padding-top:64px}h1{font-size:2.5rem}.avatar{width:132px;height:132px}}
+/* Pie */
+.foot{text-align:center;padding:34px 20px calc(30px + env(safe-area-inset-bottom));color:var(--crema)}
+.foot .wa{display:inline-grid;place-items:center;width:52px;height:52px}
+.foot .wa svg{width:40px;height:40px;fill:none;stroke:var(--crema);stroke-width:1.4}
+.foot .ig{display:block;margin-top:6px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.foot .ig:hover{opacity:1}
+.foot nav{display:flex;justify-content:center;gap:14px;margin-top:18px;font-size:.72rem;opacity:.7}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (min-width:520px){.cover{border-radius:0 0 26px 26px;height:210px}}
 </style>
 </head>
 <body>
-
-<header class="hero">
-  <div class="arcs" aria-hidden="true"><i></i><i></i></div>
-  <div class="wrap">
+<div class="card">
+  <div class="cover" aria-hidden="true"></div>
+  <header class="head">
     <div class="avatar"><img src="/assets/img/bio/avatar.jpg" width="360" height="360" alt="Jenny Briggs, cosmiatra"></div>
     <h1>Jenny Briggs</h1>
-    <span class="role">Cosmiatra</span>
-    <p class="bio">Especialista en <em>postoperatorio estético</em> y drenajes linfáticos. Cuido tu recuperación y formo a profesionales.</p>
-    <div class="social">
-      <a href="https://www.instagram.com/ctra_jennybriggs/" target="_blank" rel="noopener" aria-label="Instagram de Jenny Briggs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.1 1.4C1.3 2.6.9 3.3.6 4.1.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.2.6 2.9.3.8.7 1.5 1.4 2.1.7.7 1.3 1.1 2.1 1.4.8.3 1.6.5 2.9.6 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.3 2.9-.6.8-.3 1.5-.7 2.1-1.4.7-.7 1.1-1.3 1.4-2.1.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.2-.6-2.9-.3-.8-.7-1.5-1.4-2.1C21.4 1.3 20.7.9 19.9.6 19.1.3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
-      <a data-wa="general" aria-label="Escribir a Jenny por WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
-      <a data-mailto="marca.email" aria-label="Escribir un correo a Jenny"><span class="sr-only">Correo</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2V5zm2 2v.5l8 5 8-5V7H4zm16 2.8-8 5-8-5V17h16V9.8z"/></svg></a>
-    </div>
-  </div>
-</header>
+    <p class="role">Cosmiatra · Postoperatorio</p>
+  </header>
 
-<nav class="switch" aria-label="Elige tu ruta">
-  <div class="wrap">
-    <div class="seg">
-      <a href="#pacientes" data-seg="pacientes" aria-current="true">Soy paciente</a>
-      <a href="#profesionales" data-seg="profesionales">Soy profesional</a>
-    </div>
-  </div>
-</nav>
+  <main class="links">
+    <p class="grp" id="pacientes">Pacientes</p>
+    <a class="bt gold" data-href="spa.landing" data-utm data-fallback-wa="drenajes" data-track="Contact" data-track-params='{"content_name":"Bio - Agendar spa"}'>Agendar cita en el spa</a>
+    <a class="bt" href="/spa/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Paquetes y fajas"}'>Paquetes postoperatorios</a>
+    <a class="bt" href="/spa/#fajas" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Fajas"}'>Fajas postquirúrgicas</a>
+    <a class="bt" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Asesoría paciente"}'>Asesoría personalizada</a>
 
-<main>
-<section class="ruta" id="pacientes">
-  <div class="wrap">
-    <span class="kicker">Para pacientes</span>
-    <h2>Tu recuperación, <em>en buenas manos</em></h2>
-    <p class="sub">Drenajes y acompañamiento después de tu cirugía estética.</p>
-    <div class="links">
-      <a class="lk main" data-href="spa.landing" data-utm data-fallback-wa="drenajes" data-track="Contact" data-track-params='{"content_name":"Bio - Agendar spa"}'>
-        <span class="badge">Recomendado</span>
-        <span class="th"><img src="/assets/img/bio/spa.jpg" width="200" height="200" alt="" loading="lazy"></span>
-        <span class="tx"><b>Agendar cita en el spa</b><small>Drenajes linfáticos y tratamientos postoperatorios</small></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-      <a class="lk" href="/spa/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Paquetes y fajas"}'>
-        <span class="th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></span>
-        <span class="tx"><b>Paquetes postoperatorios y fajas</b><small>Planes de recuperación desde <span data-cfg="spa.paquetes.basic.precio" data-format="price"></span></small></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-      <a class="lk" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Asesoría paciente"}'>
-        <span class="th"><img src="/assets/img/bio/asesoria.jpg" width="200" height="200" alt="" loading="lazy"></span>
-        <span class="tx"><b>Asesoría personalizada</b><small>Planifica tu postoperatorio desde antes de la cirugía · cupos limitados</small></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-      <a class="lk wa" data-wa="spa" target="_blank" rel="noopener">
-        <span class="th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></span>
-        <span class="tx"><b>Escríbenos por WhatsApp</b><small>Resolvemos tus dudas y te ayudamos a agendar</small></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-    </div>
-    <div class="sep"></div>
-  </div>
-</section>
+    <p class="grp" id="profesionales">Profesionales</p>
+    <a class="bt gold" href="/clase-gratis/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Clase gratis"}'>Clase gratis por Zoom</a>
+    <a class="bt" href="/guia/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Guía"}'>Guía de postoperatorio <span class="pr" data-cfg="guia.precio" data-format="price"></span></a>
+    <a class="bt" href="/curso/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Curso"}'>Curso grabado</a>
+    <a class="bt" href="/profesionales/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Servicios pro"}'>Servicios para profesionales</a>
+    <a class="bt" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Mentoría 1 a 1"}'>Mentoría 1 a 1</a>
+  </main>
 
-<section class="ruta" id="profesionales">
-  <div class="wrap">
-    <span class="kicker">Para profesionales</span>
-    <h2>Especialízate en <em>postoperatorio</em></h2>
-    <p class="sub">Para cosmiatras, cosmetólogas y fisioterapeutas. Empieza gratis.</p>
-    <div class="links">
-      <a class="lk main" href="/clase-gratis/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Clase gratis"}'>
-        <span class="badge">Gratis</span>
-        <span class="th"><svg viewBox="0 0 24 24" aria-hidden="true" style="stroke:#E3C08F"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span>
-        <span class="tx"><b>Clase gratis en vivo por Zoom</b><small>Fundamentos de un buen postoperatorio · reserva tu cupo</small></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-      <a class="lk" href="/guia/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Guía"}'>
-        <span class="th"><img src="/assets/img/bio/guia.jpg" width="200" height="200" alt="" loading="lazy"></span>
-        <span class="tx"><b data-cfg="guia.nombre">Guía para un buen postoperatorio</b><small>Ebook para cosmiatras con fichas imprimibles</small></span>
-        <span class="price" data-cfg="guia.precio" data-format="price"></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-      <a class="lk" href="/curso/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Curso"}'>
-        <span class="th"><img src="/assets/img/bio/curso.jpg" width="200" height="200" alt="" loading="lazy"></span>
-        <span class="tx"><b>Curso de postoperatorio</b><small><span data-cfg="curso.clases"></span> clases grabadas para aprender a tu ritmo</small></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-      <a class="lk" href="/profesionales/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Servicios pro"}'>
-        <span class="th"><img src="/assets/img/bio/pro.jpg" width="200" height="200" alt="" loading="lazy"></span>
-        <span class="tx"><b>Servicios para tu cabina</b><small>Protocolos, fichas editables, mentoría grupal y certificación</small></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-      <a class="lk" href="/asesoria/" data-in data-track="Bio" data-track-params='{"content_name":"Bio - Mentoría 1 a 1"}'>
-        <span class="th"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/><path d="M17 4l1 2 2 .3-1.5 1.4.4 2.1L17 8.8"/></svg></span>
-        <span class="tx"><b>Mentoría 1 a 1 con Jenny</b><small>Acompañamiento directo para crecer tu práctica · aplica</small></span>
-        <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
-      </a>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span class="logo">Jenny Briggs</span>
-    Cosmiatra especialista en postoperatorio estético
-    <nav aria-label="Más enlaces">
-      <a href="/spa/" data-in>Spa</a><a href="/guia/" data-in>Guía</a><a href="/curso/" data-in>Curso</a><a href="/profesionales/" data-in>Profesionales</a><a href="/privacidad/">Privacidad</a>
-    </nav>
-    © <span data-year></span> Jenny Briggs
-  </div>
-</footer>
+  <footer class="foot">
+    <a class="wa" data-wa="general" target="_blank" rel="noopener" aria-label="Escribir a Jenny por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.5 12.5 0 0 0 5.2 22.3L3.5 28.5l6.4-1.7A12.5 12.5 0 1 0 16 3.5z" stroke-linejoin="round"/><path d="M11.6 9.8c-.4 0-.9.1-1.2.5-.4.5-1.3 1.3-1.3 3s1.3 3.4 1.5 3.6c.2.2 2.5 4 6.2 5.4 3 1.2 3.7.9 4.3.9.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.6.2-1.7-.1-.2-.3-.3-.7-.5l-2.4-1.2c-.3-.1-.6-.2-.8.2l-1.1 1.4c-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2.1-.5 0-.7l-1.1-2.6c-.3-.7-.6-.6-.8-.6z" fill="#F7F1EC" stroke="none"/></svg></a>
+    <a class="ig" href="https://www.instagram.com/ctra_jennybriggs/" target="_blank" rel="noopener">@ctra_jennybriggs</a>
+    <nav aria-label="Más enlaces"><a href="/privacidad/">Privacidad</a><span>© <span data-year></span> Jenny Briggs</span></nav>
+  </footer>
+</div>
 
 <script>
-/* Pasa las UTM de Instagram/anuncios a las páginas internas y marca la ruta visible */
+/* Pasa las UTM de Instagram/anuncios a las páginas internas  */
 document.addEventListener('DOMContentLoaded', function () {
   if (window.JB && JB.withUtm) {
     document.querySelectorAll('a[data-in]').forEach(function (a) {
       var u = JB.withUtm(a.getAttribute('href'));
       a.setAttribute('href', u.replace(location.origin, ''));
     });
-  }
-  var segs = document.querySelectorAll('[data-seg]');
-  function mark(id) { segs.forEach(function (s) { s.setAttribute('aria-current', s.getAttribute('data-seg') === id ? 'true' : 'false'); }); }
-  segs.forEach(function (s) { s.addEventListener('click', function () { mark(s.getAttribute('data-seg')); }); });
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) mark(e.target.id); });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    ['pacientes', 'profesionales'].forEach(function (id) { io.observe(document.getElementById(id)); });
   }
   if (/[?&]ruta=pro/.test(location.search)) document.getElementById('profesionales').scrollIntoView();
 });
